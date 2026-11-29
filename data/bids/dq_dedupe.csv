@@ -1,0 +1,2 @@
+raw_rows,dedup_bids,distinct_block_hashes,block_hashes_under_several_pubkeys,bids_with_conflicting_values,getheader_block_hashes,getheader_only_block_hashes,bids_without_relay_ts,mean_archive_rows_per_bid,share_seen_in_us_stream,share_seen_in_data_api,slots_with_bids,sample_slots,first_slot,last_slot,distinct_pubkeys
+160544785,160360016,151670580,8034741.0,0.0,184769,31160,0.0,1.0,0.1333698794342849,0.8666301205657151,49673,50396,15634801,15685196,102

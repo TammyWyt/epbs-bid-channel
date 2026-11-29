@@ -1,0 +1,2 @@
+slots,pubkeys_mean,pubkeys_p50,pubkeys_p90,pubkeys_p99,pubkeys_p99_9,pubkeys_max,entities_mean,entities_p50,entities_p90,entities_p99,entities_p99_9,entities_max,bids_per_slot_mean,bids_per_slot_p50,bids_per_slot_p90,bids_per_slot_p99,bids_per_slot_p99_9,bids_per_slot_max
+49673,48.49870150786141,49.0,57.0,64.0,69.0,76,19.09343103899503,19.0,22.0,30.0,33.0,35,3228.3134902260786,2920.0,5237.0,8463.559999999998,12760.104000000058,34291

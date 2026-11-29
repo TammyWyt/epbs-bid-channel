@@ -1,0 +1,2 @@
+delivered_rows_dedup,slots_delivered,sample_slots,share_slots_delivered,extra_blockhashes_same_slot,share_winner_blockhash_in_archive,share_winner_blockhash_and_pubkey_in_archive
+46824,46824,50396,0.9291213588380031,0,0.5974500256278832,0.5577481633350418

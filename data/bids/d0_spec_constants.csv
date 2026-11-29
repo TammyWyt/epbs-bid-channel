@@ -1,0 +1,7 @@
+quantity,value
+MIN_DEPOSIT_AMOUNT (ETH),1.0
+SLOTS_PER_EPOCH,32.0
+BuilderPendingPayments length (slots),64.0
+unrevealed payload: min slots pending until epoch processing,33.0
+unrevealed payload: max slots pending until epoch processing,64.0
+revealed payload: slots pending until settled by child block,1.0

@@ -1,0 +1,2003 @@
+rk,entity,kind,bin_lo_ms,bin_hi_ms,n_improving
+0,all entities,underflow,,-12000,0
+0,all entities,bin,-12000,-11900,0
+0,all entities,bin,-11900,-11800,0
+0,all entities,bin,-11800,-11700,0
+0,all entities,bin,-11700,-11600,0
+0,all entities,bin,-11600,-11500,0
+0,all entities,bin,-11500,-11400,0
+0,all entities,bin,-11400,-11300,0
+0,all entities,bin,-11300,-11200,0
+0,all entities,bin,-11200,-11100,0
+0,all entities,bin,-11100,-11000,0
+0,all entities,bin,-11000,-10900,1
+0,all entities,bin,-10900,-10800,0
+0,all entities,bin,-10800,-10700,0
+0,all entities,bin,-10700,-10600,6
+0,all entities,bin,-10600,-10500,4
+0,all entities,bin,-10500,-10400,6
+0,all entities,bin,-10400,-10300,7
+0,all entities,bin,-10300,-10200,10
+0,all entities,bin,-10200,-10100,26
+0,all entities,bin,-10100,-10000,41
+0,all entities,bin,-10000,-9900,66
+0,all entities,bin,-9900,-9800,104
+0,all entities,bin,-9800,-9700,126
+0,all entities,bin,-9700,-9600,114
+0,all entities,bin,-9600,-9500,144
+0,all entities,bin,-9500,-9400,181
+0,all entities,bin,-9400,-9300,224
+0,all entities,bin,-9300,-9200,253
+0,all entities,bin,-9200,-9100,360
+0,all entities,bin,-9100,-9000,528
+0,all entities,bin,-9000,-8900,690
+0,all entities,bin,-8900,-8800,714
+0,all entities,bin,-8800,-8700,833
+0,all entities,bin,-8700,-8600,897
+0,all entities,bin,-8600,-8500,911
+0,all entities,bin,-8500,-8400,1005
+0,all entities,bin,-8400,-8300,913
+0,all entities,bin,-8300,-8200,879
+0,all entities,bin,-8200,-8100,1019
+0,all entities,bin,-8100,-8000,997
+0,all entities,bin,-8000,-7900,36466
+0,all entities,bin,-7900,-7800,52442
+0,all entities,bin,-7800,-7700,44293
+0,all entities,bin,-7700,-7600,39373
+0,all entities,bin,-7600,-7500,37759
+0,all entities,bin,-7500,-7400,37341
+0,all entities,bin,-7400,-7300,38529
+0,all entities,bin,-7300,-7200,39178
+0,all entities,bin,-7200,-7100,37203
+0,all entities,bin,-7100,-7000,36162
+0,all entities,bin,-7000,-6900,38778
+0,all entities,bin,-6900,-6800,40230
+0,all entities,bin,-6800,-6700,37799
+0,all entities,bin,-6700,-6600,37334
+0,all entities,bin,-6600,-6500,34772
+0,all entities,bin,-6500,-6400,34933
+0,all entities,bin,-6400,-6300,36955
+0,all entities,bin,-6300,-6200,35161
+0,all entities,bin,-6200,-6100,34189
+0,all entities,bin,-6100,-6000,34376
+0,all entities,bin,-6000,-5900,34735
+0,all entities,bin,-5900,-5800,36744
+0,all entities,bin,-5800,-5700,37253
+0,all entities,bin,-5700,-5600,35238
+0,all entities,bin,-5600,-5500,34095
+0,all entities,bin,-5500,-5400,35862
+0,all entities,bin,-5400,-5300,38676
+0,all entities,bin,-5300,-5200,37633
+0,all entities,bin,-5200,-5100,36796
+0,all entities,bin,-5100,-5000,35035
+0,all entities,bin,-5000,-4900,36229
+0,all entities,bin,-4900,-4800,38946
+0,all entities,bin,-4800,-4700,37762
+0,all entities,bin,-4700,-4600,36233
+0,all entities,bin,-4600,-4500,34169
+0,all entities,bin,-4500,-4400,34927
+0,all entities,bin,-4400,-4300,35220
+0,all entities,bin,-4300,-4200,34341
+0,all entities,bin,-4200,-4100,34053
+0,all entities,bin,-4100,-4000,32576
+0,all entities,bin,-4000,-3900,33236
+0,all entities,bin,-3900,-3800,35440
+0,all entities,bin,-3800,-3700,31814
+0,all entities,bin,-3700,-3600,29945
+0,all entities,bin,-3600,-3500,27525
+0,all entities,bin,-3500,-3400,27972
+0,all entities,bin,-3400,-3300,29341
+0,all entities,bin,-3300,-3200,28261
+0,all entities,bin,-3200,-3100,27905
+0,all entities,bin,-3100,-3000,26905
+0,all entities,bin,-3000,-2900,28271
+0,all entities,bin,-2900,-2800,29976
+0,all entities,bin,-2800,-2700,29581
+0,all entities,bin,-2700,-2600,28686
+0,all entities,bin,-2600,-2500,27290
+0,all entities,bin,-2500,-2400,28726
+0,all entities,bin,-2400,-2300,29651
+0,all entities,bin,-2300,-2200,28280
+0,all entities,bin,-2200,-2100,28392
+0,all entities,bin,-2100,-2000,31072
+0,all entities,bin,-2000,-1900,79218
+0,all entities,bin,-1900,-1800,82304
+0,all entities,bin,-1800,-1700,76388
+0,all entities,bin,-1700,-1600,71410
+0,all entities,bin,-1600,-1500,70229
+0,all entities,bin,-1500,-1400,69961
+0,all entities,bin,-1400,-1300,70625
+0,all entities,bin,-1300,-1200,70502
+0,all entities,bin,-1200,-1100,70760
+0,all entities,bin,-1100,-1000,68612
+0,all entities,bin,-1000,-900,954401
+0,all entities,bin,-900,-800,807317
+0,all entities,bin,-800,-700,658246
+0,all entities,bin,-700,-600,592040
+0,all entities,bin,-600,-500,510506
+0,all entities,bin,-500,-400,351259
+0,all entities,bin,-400,-300,215462
+0,all entities,bin,-300,-200,163002
+0,all entities,bin,-200,-100,145877
+0,all entities,bin,-100,0,137835
+0,all entities,bin,0,100,125718
+0,all entities,bin,100,200,131307
+0,all entities,bin,200,300,131890
+0,all entities,bin,300,400,118370
+0,all entities,bin,400,500,101155
+0,all entities,bin,500,600,248738
+0,all entities,bin,600,700,230667
+0,all entities,bin,700,800,319018
+0,all entities,bin,800,900,375538
+0,all entities,bin,900,1000,343325
+0,all entities,bin,1000,1100,261353
+0,all entities,bin,1100,1200,217592
+0,all entities,bin,1200,1300,187111
+0,all entities,bin,1300,1400,156220
+0,all entities,bin,1400,1500,140186
+0,all entities,bin,1500,1600,121705
+0,all entities,bin,1600,1700,104875
+0,all entities,bin,1700,1800,90058
+0,all entities,bin,1800,1900,81517
+0,all entities,bin,1900,2000,72867
+0,all entities,bin,2000,2100,83150
+0,all entities,bin,2100,2200,74015
+0,all entities,bin,2200,2300,63241
+0,all entities,bin,2300,2400,58232
+0,all entities,bin,2400,2500,54635
+0,all entities,bin,2500,2600,52054
+0,all entities,bin,2600,2700,53372
+0,all entities,bin,2700,2800,43759
+0,all entities,bin,2800,2900,31530
+0,all entities,bin,2900,3000,24201
+0,all entities,bin,3000,3100,21832
+0,all entities,bin,3100,3200,24897
+0,all entities,bin,3200,3300,23769
+0,all entities,bin,3300,3400,15472
+0,all entities,bin,3400,3500,6676
+0,all entities,bin,3500,3600,2787
+0,all entities,bin,3600,3700,1501
+0,all entities,bin,3700,3800,651
+0,all entities,bin,3800,3900,430
+0,all entities,bin,3900,4000,303
+0,all entities,bin,4000,4100,68
+0,all entities,bin,4100,4200,19
+0,all entities,bin,4200,4300,13
+0,all entities,bin,4300,4400,13
+0,all entities,bin,4400,4500,12
+0,all entities,bin,4500,4600,9
+0,all entities,bin,4600,4700,12
+0,all entities,bin,4700,4800,8
+0,all entities,bin,4800,4900,7
+0,all entities,bin,4900,5000,7
+0,all entities,bin,5000,5100,5
+0,all entities,bin,5100,5200,1
+0,all entities,bin,5200,5300,2
+0,all entities,bin,5300,5400,0
+0,all entities,bin,5400,5500,0
+0,all entities,bin,5500,5600,0
+0,all entities,bin,5600,5700,0
+0,all entities,bin,5700,5800,0
+0,all entities,bin,5800,5900,0
+0,all entities,bin,5900,6000,0
+0,all entities,overflow,6000,,5
+1,Titan (titanbuilder.xyz),underflow,,-12000,0
+1,Titan (titanbuilder.xyz),bin,-12000,-11900,0
+1,Titan (titanbuilder.xyz),bin,-11900,-11800,0
+1,Titan (titanbuilder.xyz),bin,-11800,-11700,0
+1,Titan (titanbuilder.xyz),bin,-11700,-11600,0
+1,Titan (titanbuilder.xyz),bin,-11600,-11500,0
+1,Titan (titanbuilder.xyz),bin,-11500,-11400,0
+1,Titan (titanbuilder.xyz),bin,-11400,-11300,0
+1,Titan (titanbuilder.xyz),bin,-11300,-11200,0
+1,Titan (titanbuilder.xyz),bin,-11200,-11100,0
+1,Titan (titanbuilder.xyz),bin,-11100,-11000,0
+1,Titan (titanbuilder.xyz),bin,-11000,-10900,0
+1,Titan (titanbuilder.xyz),bin,-10900,-10800,0
+1,Titan (titanbuilder.xyz),bin,-10800,-10700,0
+1,Titan (titanbuilder.xyz),bin,-10700,-10600,0
+1,Titan (titanbuilder.xyz),bin,-10600,-10500,0
+1,Titan (titanbuilder.xyz),bin,-10500,-10400,0
+1,Titan (titanbuilder.xyz),bin,-10400,-10300,0
+1,Titan (titanbuilder.xyz),bin,-10300,-10200,0
+1,Titan (titanbuilder.xyz),bin,-10200,-10100,0
+1,Titan (titanbuilder.xyz),bin,-10100,-10000,0
+1,Titan (titanbuilder.xyz),bin,-10000,-9900,0
+1,Titan (titanbuilder.xyz),bin,-9900,-9800,0
+1,Titan (titanbuilder.xyz),bin,-9800,-9700,0
+1,Titan (titanbuilder.xyz),bin,-9700,-9600,0
+1,Titan (titanbuilder.xyz),bin,-9600,-9500,0
+1,Titan (titanbuilder.xyz),bin,-9500,-9400,0
+1,Titan (titanbuilder.xyz),bin,-9400,-9300,0
+1,Titan (titanbuilder.xyz),bin,-9300,-9200,0
+1,Titan (titanbuilder.xyz),bin,-9200,-9100,0
+1,Titan (titanbuilder.xyz),bin,-9100,-9000,0
+1,Titan (titanbuilder.xyz),bin,-9000,-8900,0
+1,Titan (titanbuilder.xyz),bin,-8900,-8800,0
+1,Titan (titanbuilder.xyz),bin,-8800,-8700,0
+1,Titan (titanbuilder.xyz),bin,-8700,-8600,0
+1,Titan (titanbuilder.xyz),bin,-8600,-8500,0
+1,Titan (titanbuilder.xyz),bin,-8500,-8400,0
+1,Titan (titanbuilder.xyz),bin,-8400,-8300,0
+1,Titan (titanbuilder.xyz),bin,-8300,-8200,0
+1,Titan (titanbuilder.xyz),bin,-8200,-8100,0
+1,Titan (titanbuilder.xyz),bin,-8100,-8000,0
+1,Titan (titanbuilder.xyz),bin,-8000,-7900,0
+1,Titan (titanbuilder.xyz),bin,-7900,-7800,0
+1,Titan (titanbuilder.xyz),bin,-7800,-7700,0
+1,Titan (titanbuilder.xyz),bin,-7700,-7600,0
+1,Titan (titanbuilder.xyz),bin,-7600,-7500,0
+1,Titan (titanbuilder.xyz),bin,-7500,-7400,0
+1,Titan (titanbuilder.xyz),bin,-7400,-7300,0
+1,Titan (titanbuilder.xyz),bin,-7300,-7200,0
+1,Titan (titanbuilder.xyz),bin,-7200,-7100,0
+1,Titan (titanbuilder.xyz),bin,-7100,-7000,0
+1,Titan (titanbuilder.xyz),bin,-7000,-6900,0
+1,Titan (titanbuilder.xyz),bin,-6900,-6800,0
+1,Titan (titanbuilder.xyz),bin,-6800,-6700,0
+1,Titan (titanbuilder.xyz),bin,-6700,-6600,0
+1,Titan (titanbuilder.xyz),bin,-6600,-6500,0
+1,Titan (titanbuilder.xyz),bin,-6500,-6400,0
+1,Titan (titanbuilder.xyz),bin,-6400,-6300,0
+1,Titan (titanbuilder.xyz),bin,-6300,-6200,0
+1,Titan (titanbuilder.xyz),bin,-6200,-6100,0
+1,Titan (titanbuilder.xyz),bin,-6100,-6000,0
+1,Titan (titanbuilder.xyz),bin,-6000,-5900,0
+1,Titan (titanbuilder.xyz),bin,-5900,-5800,1
+1,Titan (titanbuilder.xyz),bin,-5800,-5700,0
+1,Titan (titanbuilder.xyz),bin,-5700,-5600,0
+1,Titan (titanbuilder.xyz),bin,-5600,-5500,0
+1,Titan (titanbuilder.xyz),bin,-5500,-5400,0
+1,Titan (titanbuilder.xyz),bin,-5400,-5300,0
+1,Titan (titanbuilder.xyz),bin,-5300,-5200,0
+1,Titan (titanbuilder.xyz),bin,-5200,-5100,1
+1,Titan (titanbuilder.xyz),bin,-5100,-5000,0
+1,Titan (titanbuilder.xyz),bin,-5000,-4900,0
+1,Titan (titanbuilder.xyz),bin,-4900,-4800,0
+1,Titan (titanbuilder.xyz),bin,-4800,-4700,0
+1,Titan (titanbuilder.xyz),bin,-4700,-4600,1
+1,Titan (titanbuilder.xyz),bin,-4600,-4500,1
+1,Titan (titanbuilder.xyz),bin,-4500,-4400,0
+1,Titan (titanbuilder.xyz),bin,-4400,-4300,0
+1,Titan (titanbuilder.xyz),bin,-4300,-4200,0
+1,Titan (titanbuilder.xyz),bin,-4200,-4100,0
+1,Titan (titanbuilder.xyz),bin,-4100,-4000,0
+1,Titan (titanbuilder.xyz),bin,-4000,-3900,22
+1,Titan (titanbuilder.xyz),bin,-3900,-3800,18
+1,Titan (titanbuilder.xyz),bin,-3800,-3700,13
+1,Titan (titanbuilder.xyz),bin,-3700,-3600,2
+1,Titan (titanbuilder.xyz),bin,-3600,-3500,8
+1,Titan (titanbuilder.xyz),bin,-3500,-3400,24
+1,Titan (titanbuilder.xyz),bin,-3400,-3300,18
+1,Titan (titanbuilder.xyz),bin,-3300,-3200,16
+1,Titan (titanbuilder.xyz),bin,-3200,-3100,20
+1,Titan (titanbuilder.xyz),bin,-3100,-3000,18
+1,Titan (titanbuilder.xyz),bin,-3000,-2900,15
+1,Titan (titanbuilder.xyz),bin,-2900,-2800,16
+1,Titan (titanbuilder.xyz),bin,-2800,-2700,14
+1,Titan (titanbuilder.xyz),bin,-2700,-2600,18
+1,Titan (titanbuilder.xyz),bin,-2600,-2500,20
+1,Titan (titanbuilder.xyz),bin,-2500,-2400,18
+1,Titan (titanbuilder.xyz),bin,-2400,-2300,22
+1,Titan (titanbuilder.xyz),bin,-2300,-2200,19
+1,Titan (titanbuilder.xyz),bin,-2200,-2100,19
+1,Titan (titanbuilder.xyz),bin,-2100,-2000,15
+1,Titan (titanbuilder.xyz),bin,-2000,-1900,290
+1,Titan (titanbuilder.xyz),bin,-1900,-1800,363
+1,Titan (titanbuilder.xyz),bin,-1800,-1700,355
+1,Titan (titanbuilder.xyz),bin,-1700,-1600,355
+1,Titan (titanbuilder.xyz),bin,-1600,-1500,294
+1,Titan (titanbuilder.xyz),bin,-1500,-1400,348
+1,Titan (titanbuilder.xyz),bin,-1400,-1300,378
+1,Titan (titanbuilder.xyz),bin,-1300,-1200,319
+1,Titan (titanbuilder.xyz),bin,-1200,-1100,285
+1,Titan (titanbuilder.xyz),bin,-1100,-1000,280
+1,Titan (titanbuilder.xyz),bin,-1000,-900,1040
+1,Titan (titanbuilder.xyz),bin,-900,-800,523
+1,Titan (titanbuilder.xyz),bin,-800,-700,354
+1,Titan (titanbuilder.xyz),bin,-700,-600,246
+1,Titan (titanbuilder.xyz),bin,-600,-500,269
+1,Titan (titanbuilder.xyz),bin,-500,-400,153
+1,Titan (titanbuilder.xyz),bin,-400,-300,89
+1,Titan (titanbuilder.xyz),bin,-300,-200,62
+1,Titan (titanbuilder.xyz),bin,-200,-100,57
+1,Titan (titanbuilder.xyz),bin,-100,0,98
+1,Titan (titanbuilder.xyz),bin,0,100,1399
+1,Titan (titanbuilder.xyz),bin,100,200,1594
+1,Titan (titanbuilder.xyz),bin,200,300,7367
+1,Titan (titanbuilder.xyz),bin,300,400,4820
+1,Titan (titanbuilder.xyz),bin,400,500,4740
+1,Titan (titanbuilder.xyz),bin,500,600,36408
+1,Titan (titanbuilder.xyz),bin,600,700,33232
+1,Titan (titanbuilder.xyz),bin,700,800,127118
+1,Titan (titanbuilder.xyz),bin,800,900,193248
+1,Titan (titanbuilder.xyz),bin,900,1000,183942
+1,Titan (titanbuilder.xyz),bin,1000,1100,130575
+1,Titan (titanbuilder.xyz),bin,1100,1200,111683
+1,Titan (titanbuilder.xyz),bin,1200,1300,98327
+1,Titan (titanbuilder.xyz),bin,1300,1400,82346
+1,Titan (titanbuilder.xyz),bin,1400,1500,75297
+1,Titan (titanbuilder.xyz),bin,1500,1600,65643
+1,Titan (titanbuilder.xyz),bin,1600,1700,56408
+1,Titan (titanbuilder.xyz),bin,1700,1800,49600
+1,Titan (titanbuilder.xyz),bin,1800,1900,45591
+1,Titan (titanbuilder.xyz),bin,1900,2000,41203
+1,Titan (titanbuilder.xyz),bin,2000,2100,44480
+1,Titan (titanbuilder.xyz),bin,2100,2200,37167
+1,Titan (titanbuilder.xyz),bin,2200,2300,32393
+1,Titan (titanbuilder.xyz),bin,2300,2400,32182
+1,Titan (titanbuilder.xyz),bin,2400,2500,29432
+1,Titan (titanbuilder.xyz),bin,2500,2600,29343
+1,Titan (titanbuilder.xyz),bin,2600,2700,31223
+1,Titan (titanbuilder.xyz),bin,2700,2800,24085
+1,Titan (titanbuilder.xyz),bin,2800,2900,16672
+1,Titan (titanbuilder.xyz),bin,2900,3000,13000
+1,Titan (titanbuilder.xyz),bin,3000,3100,11142
+1,Titan (titanbuilder.xyz),bin,3100,3200,10749
+1,Titan (titanbuilder.xyz),bin,3200,3300,9079
+1,Titan (titanbuilder.xyz),bin,3300,3400,5326
+1,Titan (titanbuilder.xyz),bin,3400,3500,2561
+1,Titan (titanbuilder.xyz),bin,3500,3600,1133
+1,Titan (titanbuilder.xyz),bin,3600,3700,752
+1,Titan (titanbuilder.xyz),bin,3700,3800,388
+1,Titan (titanbuilder.xyz),bin,3800,3900,276
+1,Titan (titanbuilder.xyz),bin,3900,4000,184
+1,Titan (titanbuilder.xyz),bin,4000,4100,40
+1,Titan (titanbuilder.xyz),bin,4100,4200,4
+1,Titan (titanbuilder.xyz),bin,4200,4300,0
+1,Titan (titanbuilder.xyz),bin,4300,4400,1
+1,Titan (titanbuilder.xyz),bin,4400,4500,0
+1,Titan (titanbuilder.xyz),bin,4500,4600,0
+1,Titan (titanbuilder.xyz),bin,4600,4700,1
+1,Titan (titanbuilder.xyz),bin,4700,4800,0
+1,Titan (titanbuilder.xyz),bin,4800,4900,0
+1,Titan (titanbuilder.xyz),bin,4900,5000,0
+1,Titan (titanbuilder.xyz),bin,5000,5100,0
+1,Titan (titanbuilder.xyz),bin,5100,5200,0
+1,Titan (titanbuilder.xyz),bin,5200,5300,0
+1,Titan (titanbuilder.xyz),bin,5300,5400,0
+1,Titan (titanbuilder.xyz),bin,5400,5500,0
+1,Titan (titanbuilder.xyz),bin,5500,5600,0
+1,Titan (titanbuilder.xyz),bin,5600,5700,0
+1,Titan (titanbuilder.xyz),bin,5700,5800,0
+1,Titan (titanbuilder.xyz),bin,5800,5900,0
+1,Titan (titanbuilder.xyz),bin,5900,6000,0
+1,Titan (titanbuilder.xyz),overflow,6000,,0
+2,Quasar (quasar.win),underflow,,-12000,0
+2,Quasar (quasar.win),bin,-12000,-11900,0
+2,Quasar (quasar.win),bin,-11900,-11800,0
+2,Quasar (quasar.win),bin,-11800,-11700,0
+2,Quasar (quasar.win),bin,-11700,-11600,0
+2,Quasar (quasar.win),bin,-11600,-11500,0
+2,Quasar (quasar.win),bin,-11500,-11400,0
+2,Quasar (quasar.win),bin,-11400,-11300,0
+2,Quasar (quasar.win),bin,-11300,-11200,0
+2,Quasar (quasar.win),bin,-11200,-11100,0
+2,Quasar (quasar.win),bin,-11100,-11000,0
+2,Quasar (quasar.win),bin,-11000,-10900,0
+2,Quasar (quasar.win),bin,-10900,-10800,0
+2,Quasar (quasar.win),bin,-10800,-10700,0
+2,Quasar (quasar.win),bin,-10700,-10600,0
+2,Quasar (quasar.win),bin,-10600,-10500,0
+2,Quasar (quasar.win),bin,-10500,-10400,0
+2,Quasar (quasar.win),bin,-10400,-10300,0
+2,Quasar (quasar.win),bin,-10300,-10200,0
+2,Quasar (quasar.win),bin,-10200,-10100,0
+2,Quasar (quasar.win),bin,-10100,-10000,0
+2,Quasar (quasar.win),bin,-10000,-9900,0
+2,Quasar (quasar.win),bin,-9900,-9800,0
+2,Quasar (quasar.win),bin,-9800,-9700,0
+2,Quasar (quasar.win),bin,-9700,-9600,0
+2,Quasar (quasar.win),bin,-9600,-9500,0
+2,Quasar (quasar.win),bin,-9500,-9400,0
+2,Quasar (quasar.win),bin,-9400,-9300,0
+2,Quasar (quasar.win),bin,-9300,-9200,0
+2,Quasar (quasar.win),bin,-9200,-9100,0
+2,Quasar (quasar.win),bin,-9100,-9000,0
+2,Quasar (quasar.win),bin,-9000,-8900,0
+2,Quasar (quasar.win),bin,-8900,-8800,0
+2,Quasar (quasar.win),bin,-8800,-8700,0
+2,Quasar (quasar.win),bin,-8700,-8600,0
+2,Quasar (quasar.win),bin,-8600,-8500,0
+2,Quasar (quasar.win),bin,-8500,-8400,0
+2,Quasar (quasar.win),bin,-8400,-8300,0
+2,Quasar (quasar.win),bin,-8300,-8200,0
+2,Quasar (quasar.win),bin,-8200,-8100,0
+2,Quasar (quasar.win),bin,-8100,-8000,0
+2,Quasar (quasar.win),bin,-8000,-7900,0
+2,Quasar (quasar.win),bin,-7900,-7800,0
+2,Quasar (quasar.win),bin,-7800,-7700,0
+2,Quasar (quasar.win),bin,-7700,-7600,0
+2,Quasar (quasar.win),bin,-7600,-7500,0
+2,Quasar (quasar.win),bin,-7500,-7400,0
+2,Quasar (quasar.win),bin,-7400,-7300,0
+2,Quasar (quasar.win),bin,-7300,-7200,0
+2,Quasar (quasar.win),bin,-7200,-7100,0
+2,Quasar (quasar.win),bin,-7100,-7000,0
+2,Quasar (quasar.win),bin,-7000,-6900,0
+2,Quasar (quasar.win),bin,-6900,-6800,0
+2,Quasar (quasar.win),bin,-6800,-6700,0
+2,Quasar (quasar.win),bin,-6700,-6600,0
+2,Quasar (quasar.win),bin,-6600,-6500,0
+2,Quasar (quasar.win),bin,-6500,-6400,0
+2,Quasar (quasar.win),bin,-6400,-6300,0
+2,Quasar (quasar.win),bin,-6300,-6200,0
+2,Quasar (quasar.win),bin,-6200,-6100,0
+2,Quasar (quasar.win),bin,-6100,-6000,0
+2,Quasar (quasar.win),bin,-6000,-5900,0
+2,Quasar (quasar.win),bin,-5900,-5800,0
+2,Quasar (quasar.win),bin,-5800,-5700,0
+2,Quasar (quasar.win),bin,-5700,-5600,0
+2,Quasar (quasar.win),bin,-5600,-5500,0
+2,Quasar (quasar.win),bin,-5500,-5400,0
+2,Quasar (quasar.win),bin,-5400,-5300,0
+2,Quasar (quasar.win),bin,-5300,-5200,0
+2,Quasar (quasar.win),bin,-5200,-5100,0
+2,Quasar (quasar.win),bin,-5100,-5000,0
+2,Quasar (quasar.win),bin,-5000,-4900,0
+2,Quasar (quasar.win),bin,-4900,-4800,0
+2,Quasar (quasar.win),bin,-4800,-4700,0
+2,Quasar (quasar.win),bin,-4700,-4600,0
+2,Quasar (quasar.win),bin,-4600,-4500,0
+2,Quasar (quasar.win),bin,-4500,-4400,0
+2,Quasar (quasar.win),bin,-4400,-4300,0
+2,Quasar (quasar.win),bin,-4300,-4200,0
+2,Quasar (quasar.win),bin,-4200,-4100,0
+2,Quasar (quasar.win),bin,-4100,-4000,0
+2,Quasar (quasar.win),bin,-4000,-3900,0
+2,Quasar (quasar.win),bin,-3900,-3800,0
+2,Quasar (quasar.win),bin,-3800,-3700,0
+2,Quasar (quasar.win),bin,-3700,-3600,0
+2,Quasar (quasar.win),bin,-3600,-3500,0
+2,Quasar (quasar.win),bin,-3500,-3400,0
+2,Quasar (quasar.win),bin,-3400,-3300,0
+2,Quasar (quasar.win),bin,-3300,-3200,0
+2,Quasar (quasar.win),bin,-3200,-3100,0
+2,Quasar (quasar.win),bin,-3100,-3000,0
+2,Quasar (quasar.win),bin,-3000,-2900,0
+2,Quasar (quasar.win),bin,-2900,-2800,0
+2,Quasar (quasar.win),bin,-2800,-2700,0
+2,Quasar (quasar.win),bin,-2700,-2600,0
+2,Quasar (quasar.win),bin,-2600,-2500,0
+2,Quasar (quasar.win),bin,-2500,-2400,0
+2,Quasar (quasar.win),bin,-2400,-2300,0
+2,Quasar (quasar.win),bin,-2300,-2200,0
+2,Quasar (quasar.win),bin,-2200,-2100,0
+2,Quasar (quasar.win),bin,-2100,-2000,0
+2,Quasar (quasar.win),bin,-2000,-1900,0
+2,Quasar (quasar.win),bin,-1900,-1800,0
+2,Quasar (quasar.win),bin,-1800,-1700,0
+2,Quasar (quasar.win),bin,-1700,-1600,0
+2,Quasar (quasar.win),bin,-1600,-1500,0
+2,Quasar (quasar.win),bin,-1500,-1400,0
+2,Quasar (quasar.win),bin,-1400,-1300,0
+2,Quasar (quasar.win),bin,-1300,-1200,0
+2,Quasar (quasar.win),bin,-1200,-1100,0
+2,Quasar (quasar.win),bin,-1100,-1000,0
+2,Quasar (quasar.win),bin,-1000,-900,0
+2,Quasar (quasar.win),bin,-900,-800,0
+2,Quasar (quasar.win),bin,-800,-700,0
+2,Quasar (quasar.win),bin,-700,-600,0
+2,Quasar (quasar.win),bin,-600,-500,0
+2,Quasar (quasar.win),bin,-500,-400,0
+2,Quasar (quasar.win),bin,-400,-300,28074
+2,Quasar (quasar.win),bin,-300,-200,15999
+2,Quasar (quasar.win),bin,-200,-100,19202
+2,Quasar (quasar.win),bin,-100,0,24955
+2,Quasar (quasar.win),bin,0,100,26240
+2,Quasar (quasar.win),bin,100,200,31506
+2,Quasar (quasar.win),bin,200,300,30626
+2,Quasar (quasar.win),bin,300,400,30465
+2,Quasar (quasar.win),bin,400,500,22502
+2,Quasar (quasar.win),bin,500,600,18390
+2,Quasar (quasar.win),bin,600,700,21283
+2,Quasar (quasar.win),bin,700,800,17401
+2,Quasar (quasar.win),bin,800,900,13891
+2,Quasar (quasar.win),bin,900,1000,10785
+2,Quasar (quasar.win),bin,1000,1100,10008
+2,Quasar (quasar.win),bin,1100,1200,10514
+2,Quasar (quasar.win),bin,1200,1300,8637
+2,Quasar (quasar.win),bin,1300,1400,7340
+2,Quasar (quasar.win),bin,1400,1500,5602
+2,Quasar (quasar.win),bin,1500,1600,4866
+2,Quasar (quasar.win),bin,1600,1700,5006
+2,Quasar (quasar.win),bin,1700,1800,3947
+2,Quasar (quasar.win),bin,1800,1900,3456
+2,Quasar (quasar.win),bin,1900,2000,2625
+2,Quasar (quasar.win),bin,2000,2100,2399
+2,Quasar (quasar.win),bin,2100,2200,2443
+2,Quasar (quasar.win),bin,2200,2300,2176
+2,Quasar (quasar.win),bin,2300,2400,1974
+2,Quasar (quasar.win),bin,2400,2500,1726
+2,Quasar (quasar.win),bin,2500,2600,1531
+2,Quasar (quasar.win),bin,2600,2700,1717
+2,Quasar (quasar.win),bin,2700,2800,1615
+2,Quasar (quasar.win),bin,2800,2900,1377
+2,Quasar (quasar.win),bin,2900,3000,829
+2,Quasar (quasar.win),bin,3000,3100,530
+2,Quasar (quasar.win),bin,3100,3200,406
+2,Quasar (quasar.win),bin,3200,3300,200
+2,Quasar (quasar.win),bin,3300,3400,140
+2,Quasar (quasar.win),bin,3400,3500,86
+2,Quasar (quasar.win),bin,3500,3600,57
+2,Quasar (quasar.win),bin,3600,3700,32
+2,Quasar (quasar.win),bin,3700,3800,31
+2,Quasar (quasar.win),bin,3800,3900,24
+2,Quasar (quasar.win),bin,3900,4000,13
+2,Quasar (quasar.win),bin,4000,4100,7
+2,Quasar (quasar.win),bin,4100,4200,8
+2,Quasar (quasar.win),bin,4200,4300,10
+2,Quasar (quasar.win),bin,4300,4400,12
+2,Quasar (quasar.win),bin,4400,4500,10
+2,Quasar (quasar.win),bin,4500,4600,8
+2,Quasar (quasar.win),bin,4600,4700,11
+2,Quasar (quasar.win),bin,4700,4800,7
+2,Quasar (quasar.win),bin,4800,4900,5
+2,Quasar (quasar.win),bin,4900,5000,4
+2,Quasar (quasar.win),bin,5000,5100,4
+2,Quasar (quasar.win),bin,5100,5200,1
+2,Quasar (quasar.win),bin,5200,5300,2
+2,Quasar (quasar.win),bin,5300,5400,0
+2,Quasar (quasar.win),bin,5400,5500,0
+2,Quasar (quasar.win),bin,5500,5600,0
+2,Quasar (quasar.win),bin,5600,5700,0
+2,Quasar (quasar.win),bin,5700,5800,0
+2,Quasar (quasar.win),bin,5800,5900,0
+2,Quasar (quasar.win),bin,5900,6000,0
+2,Quasar (quasar.win),overflow,6000,,0
+3,BuilderNet,underflow,,-12000,0
+3,BuilderNet,bin,-12000,-11900,0
+3,BuilderNet,bin,-11900,-11800,0
+3,BuilderNet,bin,-11800,-11700,0
+3,BuilderNet,bin,-11700,-11600,0
+3,BuilderNet,bin,-11600,-11500,0
+3,BuilderNet,bin,-11500,-11400,0
+3,BuilderNet,bin,-11400,-11300,0
+3,BuilderNet,bin,-11300,-11200,0
+3,BuilderNet,bin,-11200,-11100,0
+3,BuilderNet,bin,-11100,-11000,0
+3,BuilderNet,bin,-11000,-10900,0
+3,BuilderNet,bin,-10900,-10800,0
+3,BuilderNet,bin,-10800,-10700,0
+3,BuilderNet,bin,-10700,-10600,0
+3,BuilderNet,bin,-10600,-10500,0
+3,BuilderNet,bin,-10500,-10400,0
+3,BuilderNet,bin,-10400,-10300,0
+3,BuilderNet,bin,-10300,-10200,0
+3,BuilderNet,bin,-10200,-10100,0
+3,BuilderNet,bin,-10100,-10000,0
+3,BuilderNet,bin,-10000,-9900,0
+3,BuilderNet,bin,-9900,-9800,0
+3,BuilderNet,bin,-9800,-9700,0
+3,BuilderNet,bin,-9700,-9600,0
+3,BuilderNet,bin,-9600,-9500,0
+3,BuilderNet,bin,-9500,-9400,0
+3,BuilderNet,bin,-9400,-9300,0
+3,BuilderNet,bin,-9300,-9200,0
+3,BuilderNet,bin,-9200,-9100,0
+3,BuilderNet,bin,-9100,-9000,0
+3,BuilderNet,bin,-9000,-8900,0
+3,BuilderNet,bin,-8900,-8800,0
+3,BuilderNet,bin,-8800,-8700,0
+3,BuilderNet,bin,-8700,-8600,0
+3,BuilderNet,bin,-8600,-8500,0
+3,BuilderNet,bin,-8500,-8400,0
+3,BuilderNet,bin,-8400,-8300,0
+3,BuilderNet,bin,-8300,-8200,0
+3,BuilderNet,bin,-8200,-8100,0
+3,BuilderNet,bin,-8100,-8000,0
+3,BuilderNet,bin,-8000,-7900,0
+3,BuilderNet,bin,-7900,-7800,0
+3,BuilderNet,bin,-7800,-7700,0
+3,BuilderNet,bin,-7700,-7600,0
+3,BuilderNet,bin,-7600,-7500,0
+3,BuilderNet,bin,-7500,-7400,0
+3,BuilderNet,bin,-7400,-7300,0
+3,BuilderNet,bin,-7300,-7200,0
+3,BuilderNet,bin,-7200,-7100,0
+3,BuilderNet,bin,-7100,-7000,0
+3,BuilderNet,bin,-7000,-6900,0
+3,BuilderNet,bin,-6900,-6800,0
+3,BuilderNet,bin,-6800,-6700,0
+3,BuilderNet,bin,-6700,-6600,0
+3,BuilderNet,bin,-6600,-6500,0
+3,BuilderNet,bin,-6500,-6400,0
+3,BuilderNet,bin,-6400,-6300,0
+3,BuilderNet,bin,-6300,-6200,0
+3,BuilderNet,bin,-6200,-6100,0
+3,BuilderNet,bin,-6100,-6000,0
+3,BuilderNet,bin,-6000,-5900,0
+3,BuilderNet,bin,-5900,-5800,0
+3,BuilderNet,bin,-5800,-5700,0
+3,BuilderNet,bin,-5700,-5600,0
+3,BuilderNet,bin,-5600,-5500,0
+3,BuilderNet,bin,-5500,-5400,0
+3,BuilderNet,bin,-5400,-5300,0
+3,BuilderNet,bin,-5300,-5200,0
+3,BuilderNet,bin,-5200,-5100,0
+3,BuilderNet,bin,-5100,-5000,0
+3,BuilderNet,bin,-5000,-4900,0
+3,BuilderNet,bin,-4900,-4800,0
+3,BuilderNet,bin,-4800,-4700,0
+3,BuilderNet,bin,-4700,-4600,0
+3,BuilderNet,bin,-4600,-4500,0
+3,BuilderNet,bin,-4500,-4400,0
+3,BuilderNet,bin,-4400,-4300,0
+3,BuilderNet,bin,-4300,-4200,0
+3,BuilderNet,bin,-4200,-4100,0
+3,BuilderNet,bin,-4100,-4000,0
+3,BuilderNet,bin,-4000,-3900,0
+3,BuilderNet,bin,-3900,-3800,0
+3,BuilderNet,bin,-3800,-3700,0
+3,BuilderNet,bin,-3700,-3600,0
+3,BuilderNet,bin,-3600,-3500,0
+3,BuilderNet,bin,-3500,-3400,0
+3,BuilderNet,bin,-3400,-3300,0
+3,BuilderNet,bin,-3300,-3200,0
+3,BuilderNet,bin,-3200,-3100,0
+3,BuilderNet,bin,-3100,-3000,0
+3,BuilderNet,bin,-3000,-2900,0
+3,BuilderNet,bin,-2900,-2800,0
+3,BuilderNet,bin,-2800,-2700,0
+3,BuilderNet,bin,-2700,-2600,0
+3,BuilderNet,bin,-2600,-2500,0
+3,BuilderNet,bin,-2500,-2400,0
+3,BuilderNet,bin,-2400,-2300,0
+3,BuilderNet,bin,-2300,-2200,0
+3,BuilderNet,bin,-2200,-2100,0
+3,BuilderNet,bin,-2100,-2000,0
+3,BuilderNet,bin,-2000,-1900,0
+3,BuilderNet,bin,-1900,-1800,0
+3,BuilderNet,bin,-1800,-1700,0
+3,BuilderNet,bin,-1700,-1600,0
+3,BuilderNet,bin,-1600,-1500,0
+3,BuilderNet,bin,-1500,-1400,0
+3,BuilderNet,bin,-1400,-1300,0
+3,BuilderNet,bin,-1300,-1200,0
+3,BuilderNet,bin,-1200,-1100,0
+3,BuilderNet,bin,-1100,-1000,1
+3,BuilderNet,bin,-1000,-900,11924
+3,BuilderNet,bin,-900,-800,7316
+3,BuilderNet,bin,-800,-700,6778
+3,BuilderNet,bin,-700,-600,7464
+3,BuilderNet,bin,-600,-500,8273
+3,BuilderNet,bin,-500,-400,8786
+3,BuilderNet,bin,-400,-300,16562
+3,BuilderNet,bin,-300,-200,24918
+3,BuilderNet,bin,-200,-100,25087
+3,BuilderNet,bin,-100,0,24962
+3,BuilderNet,bin,0,100,27060
+3,BuilderNet,bin,100,200,26628
+3,BuilderNet,bin,200,300,29118
+3,BuilderNet,bin,300,400,25216
+3,BuilderNet,bin,400,500,22803
+3,BuilderNet,bin,500,600,24059
+3,BuilderNet,bin,600,700,34830
+3,BuilderNet,bin,700,800,43787
+3,BuilderNet,bin,800,900,54552
+3,BuilderNet,bin,900,1000,55327
+3,BuilderNet,bin,1000,1100,50773
+3,BuilderNet,bin,1100,1200,40459
+3,BuilderNet,bin,1200,1300,32806
+3,BuilderNet,bin,1300,1400,28191
+3,BuilderNet,bin,1400,1500,26310
+3,BuilderNet,bin,1500,1600,23200
+3,BuilderNet,bin,1600,1700,18575
+3,BuilderNet,bin,1700,1800,13162
+3,BuilderNet,bin,1800,1900,11816
+3,BuilderNet,bin,1900,2000,10825
+3,BuilderNet,bin,2000,2100,10761
+3,BuilderNet,bin,2100,2200,9526
+3,BuilderNet,bin,2200,2300,7188
+3,BuilderNet,bin,2300,2400,5846
+3,BuilderNet,bin,2400,2500,6312
+3,BuilderNet,bin,2500,2600,10612
+3,BuilderNet,bin,2600,2700,9953
+3,BuilderNet,bin,2700,2800,8614
+3,BuilderNet,bin,2800,2900,6698
+3,BuilderNet,bin,2900,3000,4658
+3,BuilderNet,bin,3000,3100,4288
+3,BuilderNet,bin,3100,3200,3305
+3,BuilderNet,bin,3200,3300,2705
+3,BuilderNet,bin,3300,3400,1791
+3,BuilderNet,bin,3400,3500,783
+3,BuilderNet,bin,3500,3600,279
+3,BuilderNet,bin,3600,3700,233
+3,BuilderNet,bin,3700,3800,67
+3,BuilderNet,bin,3800,3900,53
+3,BuilderNet,bin,3900,4000,28
+3,BuilderNet,bin,4000,4100,5
+3,BuilderNet,bin,4100,4200,6
+3,BuilderNet,bin,4200,4300,2
+3,BuilderNet,bin,4300,4400,0
+3,BuilderNet,bin,4400,4500,0
+3,BuilderNet,bin,4500,4600,0
+3,BuilderNet,bin,4600,4700,0
+3,BuilderNet,bin,4700,4800,0
+3,BuilderNet,bin,4800,4900,0
+3,BuilderNet,bin,4900,5000,0
+3,BuilderNet,bin,5000,5100,0
+3,BuilderNet,bin,5100,5200,0
+3,BuilderNet,bin,5200,5300,0
+3,BuilderNet,bin,5300,5400,0
+3,BuilderNet,bin,5400,5500,0
+3,BuilderNet,bin,5500,5600,0
+3,BuilderNet,bin,5600,5700,0
+3,BuilderNet,bin,5700,5800,0
+3,BuilderNet,bin,5800,5900,0
+3,BuilderNet,bin,5900,6000,0
+3,BuilderNet,overflow,6000,,0
+4,Eureka (eurekabuilder.xyz),underflow,,-12000,0
+4,Eureka (eurekabuilder.xyz),bin,-12000,-11900,0
+4,Eureka (eurekabuilder.xyz),bin,-11900,-11800,0
+4,Eureka (eurekabuilder.xyz),bin,-11800,-11700,0
+4,Eureka (eurekabuilder.xyz),bin,-11700,-11600,0
+4,Eureka (eurekabuilder.xyz),bin,-11600,-11500,0
+4,Eureka (eurekabuilder.xyz),bin,-11500,-11400,0
+4,Eureka (eurekabuilder.xyz),bin,-11400,-11300,0
+4,Eureka (eurekabuilder.xyz),bin,-11300,-11200,0
+4,Eureka (eurekabuilder.xyz),bin,-11200,-11100,0
+4,Eureka (eurekabuilder.xyz),bin,-11100,-11000,0
+4,Eureka (eurekabuilder.xyz),bin,-11000,-10900,0
+4,Eureka (eurekabuilder.xyz),bin,-10900,-10800,0
+4,Eureka (eurekabuilder.xyz),bin,-10800,-10700,0
+4,Eureka (eurekabuilder.xyz),bin,-10700,-10600,0
+4,Eureka (eurekabuilder.xyz),bin,-10600,-10500,0
+4,Eureka (eurekabuilder.xyz),bin,-10500,-10400,0
+4,Eureka (eurekabuilder.xyz),bin,-10400,-10300,0
+4,Eureka (eurekabuilder.xyz),bin,-10300,-10200,0
+4,Eureka (eurekabuilder.xyz),bin,-10200,-10100,0
+4,Eureka (eurekabuilder.xyz),bin,-10100,-10000,0
+4,Eureka (eurekabuilder.xyz),bin,-10000,-9900,0
+4,Eureka (eurekabuilder.xyz),bin,-9900,-9800,0
+4,Eureka (eurekabuilder.xyz),bin,-9800,-9700,0
+4,Eureka (eurekabuilder.xyz),bin,-9700,-9600,0
+4,Eureka (eurekabuilder.xyz),bin,-9600,-9500,0
+4,Eureka (eurekabuilder.xyz),bin,-9500,-9400,0
+4,Eureka (eurekabuilder.xyz),bin,-9400,-9300,0
+4,Eureka (eurekabuilder.xyz),bin,-9300,-9200,0
+4,Eureka (eurekabuilder.xyz),bin,-9200,-9100,0
+4,Eureka (eurekabuilder.xyz),bin,-9100,-9000,0
+4,Eureka (eurekabuilder.xyz),bin,-9000,-8900,0
+4,Eureka (eurekabuilder.xyz),bin,-8900,-8800,0
+4,Eureka (eurekabuilder.xyz),bin,-8800,-8700,0
+4,Eureka (eurekabuilder.xyz),bin,-8700,-8600,0
+4,Eureka (eurekabuilder.xyz),bin,-8600,-8500,0
+4,Eureka (eurekabuilder.xyz),bin,-8500,-8400,0
+4,Eureka (eurekabuilder.xyz),bin,-8400,-8300,0
+4,Eureka (eurekabuilder.xyz),bin,-8300,-8200,0
+4,Eureka (eurekabuilder.xyz),bin,-8200,-8100,0
+4,Eureka (eurekabuilder.xyz),bin,-8100,-8000,0
+4,Eureka (eurekabuilder.xyz),bin,-8000,-7900,0
+4,Eureka (eurekabuilder.xyz),bin,-7900,-7800,0
+4,Eureka (eurekabuilder.xyz),bin,-7800,-7700,0
+4,Eureka (eurekabuilder.xyz),bin,-7700,-7600,0
+4,Eureka (eurekabuilder.xyz),bin,-7600,-7500,0
+4,Eureka (eurekabuilder.xyz),bin,-7500,-7400,0
+4,Eureka (eurekabuilder.xyz),bin,-7400,-7300,0
+4,Eureka (eurekabuilder.xyz),bin,-7300,-7200,0
+4,Eureka (eurekabuilder.xyz),bin,-7200,-7100,0
+4,Eureka (eurekabuilder.xyz),bin,-7100,-7000,0
+4,Eureka (eurekabuilder.xyz),bin,-7000,-6900,0
+4,Eureka (eurekabuilder.xyz),bin,-6900,-6800,0
+4,Eureka (eurekabuilder.xyz),bin,-6800,-6700,0
+4,Eureka (eurekabuilder.xyz),bin,-6700,-6600,0
+4,Eureka (eurekabuilder.xyz),bin,-6600,-6500,0
+4,Eureka (eurekabuilder.xyz),bin,-6500,-6400,0
+4,Eureka (eurekabuilder.xyz),bin,-6400,-6300,0
+4,Eureka (eurekabuilder.xyz),bin,-6300,-6200,0
+4,Eureka (eurekabuilder.xyz),bin,-6200,-6100,0
+4,Eureka (eurekabuilder.xyz),bin,-6100,-6000,0
+4,Eureka (eurekabuilder.xyz),bin,-6000,-5900,0
+4,Eureka (eurekabuilder.xyz),bin,-5900,-5800,0
+4,Eureka (eurekabuilder.xyz),bin,-5800,-5700,0
+4,Eureka (eurekabuilder.xyz),bin,-5700,-5600,0
+4,Eureka (eurekabuilder.xyz),bin,-5600,-5500,0
+4,Eureka (eurekabuilder.xyz),bin,-5500,-5400,0
+4,Eureka (eurekabuilder.xyz),bin,-5400,-5300,0
+4,Eureka (eurekabuilder.xyz),bin,-5300,-5200,0
+4,Eureka (eurekabuilder.xyz),bin,-5200,-5100,0
+4,Eureka (eurekabuilder.xyz),bin,-5100,-5000,0
+4,Eureka (eurekabuilder.xyz),bin,-5000,-4900,0
+4,Eureka (eurekabuilder.xyz),bin,-4900,-4800,0
+4,Eureka (eurekabuilder.xyz),bin,-4800,-4700,0
+4,Eureka (eurekabuilder.xyz),bin,-4700,-4600,0
+4,Eureka (eurekabuilder.xyz),bin,-4600,-4500,0
+4,Eureka (eurekabuilder.xyz),bin,-4500,-4400,0
+4,Eureka (eurekabuilder.xyz),bin,-4400,-4300,0
+4,Eureka (eurekabuilder.xyz),bin,-4300,-4200,0
+4,Eureka (eurekabuilder.xyz),bin,-4200,-4100,0
+4,Eureka (eurekabuilder.xyz),bin,-4100,-4000,0
+4,Eureka (eurekabuilder.xyz),bin,-4000,-3900,0
+4,Eureka (eurekabuilder.xyz),bin,-3900,-3800,0
+4,Eureka (eurekabuilder.xyz),bin,-3800,-3700,0
+4,Eureka (eurekabuilder.xyz),bin,-3700,-3600,0
+4,Eureka (eurekabuilder.xyz),bin,-3600,-3500,0
+4,Eureka (eurekabuilder.xyz),bin,-3500,-3400,0
+4,Eureka (eurekabuilder.xyz),bin,-3400,-3300,0
+4,Eureka (eurekabuilder.xyz),bin,-3300,-3200,0
+4,Eureka (eurekabuilder.xyz),bin,-3200,-3100,0
+4,Eureka (eurekabuilder.xyz),bin,-3100,-3000,0
+4,Eureka (eurekabuilder.xyz),bin,-3000,-2900,0
+4,Eureka (eurekabuilder.xyz),bin,-2900,-2800,0
+4,Eureka (eurekabuilder.xyz),bin,-2800,-2700,0
+4,Eureka (eurekabuilder.xyz),bin,-2700,-2600,0
+4,Eureka (eurekabuilder.xyz),bin,-2600,-2500,0
+4,Eureka (eurekabuilder.xyz),bin,-2500,-2400,0
+4,Eureka (eurekabuilder.xyz),bin,-2400,-2300,0
+4,Eureka (eurekabuilder.xyz),bin,-2300,-2200,0
+4,Eureka (eurekabuilder.xyz),bin,-2200,-2100,0
+4,Eureka (eurekabuilder.xyz),bin,-2100,-2000,0
+4,Eureka (eurekabuilder.xyz),bin,-2000,-1900,0
+4,Eureka (eurekabuilder.xyz),bin,-1900,-1800,0
+4,Eureka (eurekabuilder.xyz),bin,-1800,-1700,0
+4,Eureka (eurekabuilder.xyz),bin,-1700,-1600,0
+4,Eureka (eurekabuilder.xyz),bin,-1600,-1500,0
+4,Eureka (eurekabuilder.xyz),bin,-1500,-1400,0
+4,Eureka (eurekabuilder.xyz),bin,-1400,-1300,0
+4,Eureka (eurekabuilder.xyz),bin,-1300,-1200,0
+4,Eureka (eurekabuilder.xyz),bin,-1200,-1100,0
+4,Eureka (eurekabuilder.xyz),bin,-1100,-1000,0
+4,Eureka (eurekabuilder.xyz),bin,-1000,-900,0
+4,Eureka (eurekabuilder.xyz),bin,-900,-800,0
+4,Eureka (eurekabuilder.xyz),bin,-800,-700,0
+4,Eureka (eurekabuilder.xyz),bin,-700,-600,0
+4,Eureka (eurekabuilder.xyz),bin,-600,-500,0
+4,Eureka (eurekabuilder.xyz),bin,-500,-400,0
+4,Eureka (eurekabuilder.xyz),bin,-400,-300,0
+4,Eureka (eurekabuilder.xyz),bin,-300,-200,0
+4,Eureka (eurekabuilder.xyz),bin,-200,-100,0
+4,Eureka (eurekabuilder.xyz),bin,-100,0,0
+4,Eureka (eurekabuilder.xyz),bin,0,100,0
+4,Eureka (eurekabuilder.xyz),bin,100,200,0
+4,Eureka (eurekabuilder.xyz),bin,200,300,0
+4,Eureka (eurekabuilder.xyz),bin,300,400,0
+4,Eureka (eurekabuilder.xyz),bin,400,500,0
+4,Eureka (eurekabuilder.xyz),bin,500,600,83177
+4,Eureka (eurekabuilder.xyz),bin,600,700,69301
+4,Eureka (eurekabuilder.xyz),bin,700,800,64274
+4,Eureka (eurekabuilder.xyz),bin,800,900,52251
+4,Eureka (eurekabuilder.xyz),bin,900,1000,38313
+4,Eureka (eurekabuilder.xyz),bin,1000,1100,26140
+4,Eureka (eurekabuilder.xyz),bin,1100,1200,20768
+4,Eureka (eurekabuilder.xyz),bin,1200,1300,16112
+4,Eureka (eurekabuilder.xyz),bin,1300,1400,12617
+4,Eureka (eurekabuilder.xyz),bin,1400,1500,10563
+4,Eureka (eurekabuilder.xyz),bin,1500,1600,8823
+4,Eureka (eurekabuilder.xyz),bin,1600,1700,9077
+4,Eureka (eurekabuilder.xyz),bin,1700,1800,8039
+4,Eureka (eurekabuilder.xyz),bin,1800,1900,7112
+4,Eureka (eurekabuilder.xyz),bin,1900,2000,6566
+4,Eureka (eurekabuilder.xyz),bin,2000,2100,7051
+4,Eureka (eurekabuilder.xyz),bin,2100,2200,6639
+4,Eureka (eurekabuilder.xyz),bin,2200,2300,5110
+4,Eureka (eurekabuilder.xyz),bin,2300,2400,4448
+4,Eureka (eurekabuilder.xyz),bin,2400,2500,3863
+4,Eureka (eurekabuilder.xyz),bin,2500,2600,3126
+4,Eureka (eurekabuilder.xyz),bin,2600,2700,3519
+4,Eureka (eurekabuilder.xyz),bin,2700,2800,3514
+4,Eureka (eurekabuilder.xyz),bin,2800,2900,2462
+4,Eureka (eurekabuilder.xyz),bin,2900,3000,1716
+4,Eureka (eurekabuilder.xyz),bin,3000,3100,1203
+4,Eureka (eurekabuilder.xyz),bin,3100,3200,739
+4,Eureka (eurekabuilder.xyz),bin,3200,3300,431
+4,Eureka (eurekabuilder.xyz),bin,3300,3400,257
+4,Eureka (eurekabuilder.xyz),bin,3400,3500,177
+4,Eureka (eurekabuilder.xyz),bin,3500,3600,142
+4,Eureka (eurekabuilder.xyz),bin,3600,3700,99
+4,Eureka (eurekabuilder.xyz),bin,3700,3800,55
+4,Eureka (eurekabuilder.xyz),bin,3800,3900,42
+4,Eureka (eurekabuilder.xyz),bin,3900,4000,49
+4,Eureka (eurekabuilder.xyz),bin,4000,4100,14
+4,Eureka (eurekabuilder.xyz),bin,4100,4200,1
+4,Eureka (eurekabuilder.xyz),bin,4200,4300,1
+4,Eureka (eurekabuilder.xyz),bin,4300,4400,0
+4,Eureka (eurekabuilder.xyz),bin,4400,4500,0
+4,Eureka (eurekabuilder.xyz),bin,4500,4600,0
+4,Eureka (eurekabuilder.xyz),bin,4600,4700,0
+4,Eureka (eurekabuilder.xyz),bin,4700,4800,0
+4,Eureka (eurekabuilder.xyz),bin,4800,4900,0
+4,Eureka (eurekabuilder.xyz),bin,4900,5000,0
+4,Eureka (eurekabuilder.xyz),bin,5000,5100,0
+4,Eureka (eurekabuilder.xyz),bin,5100,5200,0
+4,Eureka (eurekabuilder.xyz),bin,5200,5300,0
+4,Eureka (eurekabuilder.xyz),bin,5300,5400,0
+4,Eureka (eurekabuilder.xyz),bin,5400,5500,0
+4,Eureka (eurekabuilder.xyz),bin,5500,5600,0
+4,Eureka (eurekabuilder.xyz),bin,5600,5700,0
+4,Eureka (eurekabuilder.xyz),bin,5700,5800,0
+4,Eureka (eurekabuilder.xyz),bin,5800,5900,0
+4,Eureka (eurekabuilder.xyz),bin,5900,6000,0
+4,Eureka (eurekabuilder.xyz),overflow,6000,,0
+5,bombora.build,underflow,,-12000,0
+5,bombora.build,bin,-12000,-11900,0
+5,bombora.build,bin,-11900,-11800,0
+5,bombora.build,bin,-11800,-11700,0
+5,bombora.build,bin,-11700,-11600,0
+5,bombora.build,bin,-11600,-11500,0
+5,bombora.build,bin,-11500,-11400,0
+5,bombora.build,bin,-11400,-11300,0
+5,bombora.build,bin,-11300,-11200,0
+5,bombora.build,bin,-11200,-11100,0
+5,bombora.build,bin,-11100,-11000,0
+5,bombora.build,bin,-11000,-10900,0
+5,bombora.build,bin,-10900,-10800,0
+5,bombora.build,bin,-10800,-10700,0
+5,bombora.build,bin,-10700,-10600,0
+5,bombora.build,bin,-10600,-10500,0
+5,bombora.build,bin,-10500,-10400,0
+5,bombora.build,bin,-10400,-10300,0
+5,bombora.build,bin,-10300,-10200,0
+5,bombora.build,bin,-10200,-10100,0
+5,bombora.build,bin,-10100,-10000,0
+5,bombora.build,bin,-10000,-9900,0
+5,bombora.build,bin,-9900,-9800,0
+5,bombora.build,bin,-9800,-9700,0
+5,bombora.build,bin,-9700,-9600,0
+5,bombora.build,bin,-9600,-9500,0
+5,bombora.build,bin,-9500,-9400,0
+5,bombora.build,bin,-9400,-9300,0
+5,bombora.build,bin,-9300,-9200,0
+5,bombora.build,bin,-9200,-9100,0
+5,bombora.build,bin,-9100,-9000,0
+5,bombora.build,bin,-9000,-8900,0
+5,bombora.build,bin,-8900,-8800,0
+5,bombora.build,bin,-8800,-8700,0
+5,bombora.build,bin,-8700,-8600,0
+5,bombora.build,bin,-8600,-8500,0
+5,bombora.build,bin,-8500,-8400,0
+5,bombora.build,bin,-8400,-8300,0
+5,bombora.build,bin,-8300,-8200,0
+5,bombora.build,bin,-8200,-8100,0
+5,bombora.build,bin,-8100,-8000,0
+5,bombora.build,bin,-8000,-7900,0
+5,bombora.build,bin,-7900,-7800,0
+5,bombora.build,bin,-7800,-7700,0
+5,bombora.build,bin,-7700,-7600,0
+5,bombora.build,bin,-7600,-7500,0
+5,bombora.build,bin,-7500,-7400,0
+5,bombora.build,bin,-7400,-7300,0
+5,bombora.build,bin,-7300,-7200,0
+5,bombora.build,bin,-7200,-7100,0
+5,bombora.build,bin,-7100,-7000,0
+5,bombora.build,bin,-7000,-6900,0
+5,bombora.build,bin,-6900,-6800,0
+5,bombora.build,bin,-6800,-6700,0
+5,bombora.build,bin,-6700,-6600,0
+5,bombora.build,bin,-6600,-6500,0
+5,bombora.build,bin,-6500,-6400,0
+5,bombora.build,bin,-6400,-6300,0
+5,bombora.build,bin,-6300,-6200,0
+5,bombora.build,bin,-6200,-6100,0
+5,bombora.build,bin,-6100,-6000,0
+5,bombora.build,bin,-6000,-5900,0
+5,bombora.build,bin,-5900,-5800,0
+5,bombora.build,bin,-5800,-5700,0
+5,bombora.build,bin,-5700,-5600,0
+5,bombora.build,bin,-5600,-5500,0
+5,bombora.build,bin,-5500,-5400,0
+5,bombora.build,bin,-5400,-5300,0
+5,bombora.build,bin,-5300,-5200,0
+5,bombora.build,bin,-5200,-5100,0
+5,bombora.build,bin,-5100,-5000,0
+5,bombora.build,bin,-5000,-4900,0
+5,bombora.build,bin,-4900,-4800,0
+5,bombora.build,bin,-4800,-4700,0
+5,bombora.build,bin,-4700,-4600,0
+5,bombora.build,bin,-4600,-4500,0
+5,bombora.build,bin,-4500,-4400,0
+5,bombora.build,bin,-4400,-4300,0
+5,bombora.build,bin,-4300,-4200,0
+5,bombora.build,bin,-4200,-4100,0
+5,bombora.build,bin,-4100,-4000,0
+5,bombora.build,bin,-4000,-3900,0
+5,bombora.build,bin,-3900,-3800,0
+5,bombora.build,bin,-3800,-3700,0
+5,bombora.build,bin,-3700,-3600,0
+5,bombora.build,bin,-3600,-3500,0
+5,bombora.build,bin,-3500,-3400,0
+5,bombora.build,bin,-3400,-3300,0
+5,bombora.build,bin,-3300,-3200,0
+5,bombora.build,bin,-3200,-3100,0
+5,bombora.build,bin,-3100,-3000,0
+5,bombora.build,bin,-3000,-2900,0
+5,bombora.build,bin,-2900,-2800,0
+5,bombora.build,bin,-2800,-2700,0
+5,bombora.build,bin,-2700,-2600,0
+5,bombora.build,bin,-2600,-2500,0
+5,bombora.build,bin,-2500,-2400,0
+5,bombora.build,bin,-2400,-2300,0
+5,bombora.build,bin,-2300,-2200,0
+5,bombora.build,bin,-2200,-2100,0
+5,bombora.build,bin,-2100,-2000,0
+5,bombora.build,bin,-2000,-1900,0
+5,bombora.build,bin,-1900,-1800,0
+5,bombora.build,bin,-1800,-1700,0
+5,bombora.build,bin,-1700,-1600,0
+5,bombora.build,bin,-1600,-1500,0
+5,bombora.build,bin,-1500,-1400,0
+5,bombora.build,bin,-1400,-1300,0
+5,bombora.build,bin,-1300,-1200,0
+5,bombora.build,bin,-1200,-1100,0
+5,bombora.build,bin,-1100,-1000,0
+5,bombora.build,bin,-1000,-900,30198
+5,bombora.build,bin,-900,-800,34611
+5,bombora.build,bin,-800,-700,34128
+5,bombora.build,bin,-700,-600,30705
+5,bombora.build,bin,-600,-500,24631
+5,bombora.build,bin,-500,-400,13646
+5,bombora.build,bin,-400,-300,6594
+5,bombora.build,bin,-300,-200,4441
+5,bombora.build,bin,-200,-100,3830
+5,bombora.build,bin,-100,0,3466
+5,bombora.build,bin,0,100,2511
+5,bombora.build,bin,100,200,2949
+5,bombora.build,bin,200,300,3213
+5,bombora.build,bin,300,400,3326
+5,bombora.build,bin,400,500,3181
+5,bombora.build,bin,500,600,7436
+5,bombora.build,bin,600,700,8461
+5,bombora.build,bin,700,800,21933
+5,bombora.build,bin,800,900,29862
+5,bombora.build,bin,900,1000,27219
+5,bombora.build,bin,1000,1100,23940
+5,bombora.build,bin,1100,1200,18649
+5,bombora.build,bin,1200,1300,17643
+5,bombora.build,bin,1300,1400,15571
+5,bombora.build,bin,1400,1500,12803
+5,bombora.build,bin,1500,1600,10496
+5,bombora.build,bin,1600,1700,8451
+5,bombora.build,bin,1700,1800,8557
+5,bombora.build,bin,1800,1900,7761
+5,bombora.build,bin,1900,2000,6591
+5,bombora.build,bin,2000,2100,12029
+5,bombora.build,bin,2100,2200,8920
+5,bombora.build,bin,2200,2300,7472
+5,bombora.build,bin,2300,2400,6551
+5,bombora.build,bin,2400,2500,5947
+5,bombora.build,bin,2500,2600,364
+5,bombora.build,bin,2600,2700,17
+5,bombora.build,bin,2700,2800,0
+5,bombora.build,bin,2800,2900,0
+5,bombora.build,bin,2900,3000,1
+5,bombora.build,bin,3000,3100,0
+5,bombora.build,bin,3100,3200,0
+5,bombora.build,bin,3200,3300,0
+5,bombora.build,bin,3300,3400,0
+5,bombora.build,bin,3400,3500,0
+5,bombora.build,bin,3500,3600,0
+5,bombora.build,bin,3600,3700,0
+5,bombora.build,bin,3700,3800,0
+5,bombora.build,bin,3800,3900,0
+5,bombora.build,bin,3900,4000,0
+5,bombora.build,bin,4000,4100,0
+5,bombora.build,bin,4100,4200,0
+5,bombora.build,bin,4200,4300,0
+5,bombora.build,bin,4300,4400,0
+5,bombora.build,bin,4400,4500,0
+5,bombora.build,bin,4500,4600,0
+5,bombora.build,bin,4600,4700,0
+5,bombora.build,bin,4700,4800,0
+5,bombora.build,bin,4800,4900,0
+5,bombora.build,bin,4900,5000,0
+5,bombora.build,bin,5000,5100,0
+5,bombora.build,bin,5100,5200,0
+5,bombora.build,bin,5200,5300,0
+5,bombora.build,bin,5300,5400,0
+5,bombora.build,bin,5400,5500,0
+5,bombora.build,bin,5500,5600,0
+5,bombora.build,bin,5600,5700,0
+5,bombora.build,bin,5700,5800,0
+5,bombora.build,bin,5800,5900,0
+5,bombora.build,bin,5900,6000,0
+5,bombora.build,overflow,6000,,0
+6,Builder+ www.btcs.com/builder,underflow,,-12000,0
+6,Builder+ www.btcs.com/builder,bin,-12000,-11900,0
+6,Builder+ www.btcs.com/builder,bin,-11900,-11800,0
+6,Builder+ www.btcs.com/builder,bin,-11800,-11700,0
+6,Builder+ www.btcs.com/builder,bin,-11700,-11600,0
+6,Builder+ www.btcs.com/builder,bin,-11600,-11500,0
+6,Builder+ www.btcs.com/builder,bin,-11500,-11400,0
+6,Builder+ www.btcs.com/builder,bin,-11400,-11300,0
+6,Builder+ www.btcs.com/builder,bin,-11300,-11200,0
+6,Builder+ www.btcs.com/builder,bin,-11200,-11100,0
+6,Builder+ www.btcs.com/builder,bin,-11100,-11000,0
+6,Builder+ www.btcs.com/builder,bin,-11000,-10900,0
+6,Builder+ www.btcs.com/builder,bin,-10900,-10800,0
+6,Builder+ www.btcs.com/builder,bin,-10800,-10700,0
+6,Builder+ www.btcs.com/builder,bin,-10700,-10600,0
+6,Builder+ www.btcs.com/builder,bin,-10600,-10500,0
+6,Builder+ www.btcs.com/builder,bin,-10500,-10400,0
+6,Builder+ www.btcs.com/builder,bin,-10400,-10300,0
+6,Builder+ www.btcs.com/builder,bin,-10300,-10200,0
+6,Builder+ www.btcs.com/builder,bin,-10200,-10100,0
+6,Builder+ www.btcs.com/builder,bin,-10100,-10000,0
+6,Builder+ www.btcs.com/builder,bin,-10000,-9900,0
+6,Builder+ www.btcs.com/builder,bin,-9900,-9800,0
+6,Builder+ www.btcs.com/builder,bin,-9800,-9700,0
+6,Builder+ www.btcs.com/builder,bin,-9700,-9600,0
+6,Builder+ www.btcs.com/builder,bin,-9600,-9500,0
+6,Builder+ www.btcs.com/builder,bin,-9500,-9400,0
+6,Builder+ www.btcs.com/builder,bin,-9400,-9300,0
+6,Builder+ www.btcs.com/builder,bin,-9300,-9200,0
+6,Builder+ www.btcs.com/builder,bin,-9200,-9100,0
+6,Builder+ www.btcs.com/builder,bin,-9100,-9000,0
+6,Builder+ www.btcs.com/builder,bin,-9000,-8900,0
+6,Builder+ www.btcs.com/builder,bin,-8900,-8800,0
+6,Builder+ www.btcs.com/builder,bin,-8800,-8700,0
+6,Builder+ www.btcs.com/builder,bin,-8700,-8600,0
+6,Builder+ www.btcs.com/builder,bin,-8600,-8500,0
+6,Builder+ www.btcs.com/builder,bin,-8500,-8400,0
+6,Builder+ www.btcs.com/builder,bin,-8400,-8300,0
+6,Builder+ www.btcs.com/builder,bin,-8300,-8200,0
+6,Builder+ www.btcs.com/builder,bin,-8200,-8100,0
+6,Builder+ www.btcs.com/builder,bin,-8100,-8000,0
+6,Builder+ www.btcs.com/builder,bin,-8000,-7900,0
+6,Builder+ www.btcs.com/builder,bin,-7900,-7800,0
+6,Builder+ www.btcs.com/builder,bin,-7800,-7700,0
+6,Builder+ www.btcs.com/builder,bin,-7700,-7600,0
+6,Builder+ www.btcs.com/builder,bin,-7600,-7500,0
+6,Builder+ www.btcs.com/builder,bin,-7500,-7400,0
+6,Builder+ www.btcs.com/builder,bin,-7400,-7300,0
+6,Builder+ www.btcs.com/builder,bin,-7300,-7200,0
+6,Builder+ www.btcs.com/builder,bin,-7200,-7100,0
+6,Builder+ www.btcs.com/builder,bin,-7100,-7000,0
+6,Builder+ www.btcs.com/builder,bin,-7000,-6900,0
+6,Builder+ www.btcs.com/builder,bin,-6900,-6800,0
+6,Builder+ www.btcs.com/builder,bin,-6800,-6700,0
+6,Builder+ www.btcs.com/builder,bin,-6700,-6600,0
+6,Builder+ www.btcs.com/builder,bin,-6600,-6500,0
+6,Builder+ www.btcs.com/builder,bin,-6500,-6400,0
+6,Builder+ www.btcs.com/builder,bin,-6400,-6300,0
+6,Builder+ www.btcs.com/builder,bin,-6300,-6200,0
+6,Builder+ www.btcs.com/builder,bin,-6200,-6100,0
+6,Builder+ www.btcs.com/builder,bin,-6100,-6000,0
+6,Builder+ www.btcs.com/builder,bin,-6000,-5900,0
+6,Builder+ www.btcs.com/builder,bin,-5900,-5800,0
+6,Builder+ www.btcs.com/builder,bin,-5800,-5700,0
+6,Builder+ www.btcs.com/builder,bin,-5700,-5600,0
+6,Builder+ www.btcs.com/builder,bin,-5600,-5500,0
+6,Builder+ www.btcs.com/builder,bin,-5500,-5400,0
+6,Builder+ www.btcs.com/builder,bin,-5400,-5300,0
+6,Builder+ www.btcs.com/builder,bin,-5300,-5200,0
+6,Builder+ www.btcs.com/builder,bin,-5200,-5100,0
+6,Builder+ www.btcs.com/builder,bin,-5100,-5000,0
+6,Builder+ www.btcs.com/builder,bin,-5000,-4900,0
+6,Builder+ www.btcs.com/builder,bin,-4900,-4800,0
+6,Builder+ www.btcs.com/builder,bin,-4800,-4700,0
+6,Builder+ www.btcs.com/builder,bin,-4700,-4600,0
+6,Builder+ www.btcs.com/builder,bin,-4600,-4500,0
+6,Builder+ www.btcs.com/builder,bin,-4500,-4400,0
+6,Builder+ www.btcs.com/builder,bin,-4400,-4300,0
+6,Builder+ www.btcs.com/builder,bin,-4300,-4200,0
+6,Builder+ www.btcs.com/builder,bin,-4200,-4100,0
+6,Builder+ www.btcs.com/builder,bin,-4100,-4000,0
+6,Builder+ www.btcs.com/builder,bin,-4000,-3900,0
+6,Builder+ www.btcs.com/builder,bin,-3900,-3800,0
+6,Builder+ www.btcs.com/builder,bin,-3800,-3700,0
+6,Builder+ www.btcs.com/builder,bin,-3700,-3600,0
+6,Builder+ www.btcs.com/builder,bin,-3600,-3500,0
+6,Builder+ www.btcs.com/builder,bin,-3500,-3400,0
+6,Builder+ www.btcs.com/builder,bin,-3400,-3300,0
+6,Builder+ www.btcs.com/builder,bin,-3300,-3200,0
+6,Builder+ www.btcs.com/builder,bin,-3200,-3100,0
+6,Builder+ www.btcs.com/builder,bin,-3100,-3000,0
+6,Builder+ www.btcs.com/builder,bin,-3000,-2900,0
+6,Builder+ www.btcs.com/builder,bin,-2900,-2800,0
+6,Builder+ www.btcs.com/builder,bin,-2800,-2700,0
+6,Builder+ www.btcs.com/builder,bin,-2700,-2600,0
+6,Builder+ www.btcs.com/builder,bin,-2600,-2500,0
+6,Builder+ www.btcs.com/builder,bin,-2500,-2400,0
+6,Builder+ www.btcs.com/builder,bin,-2400,-2300,0
+6,Builder+ www.btcs.com/builder,bin,-2300,-2200,0
+6,Builder+ www.btcs.com/builder,bin,-2200,-2100,0
+6,Builder+ www.btcs.com/builder,bin,-2100,-2000,0
+6,Builder+ www.btcs.com/builder,bin,-2000,-1900,0
+6,Builder+ www.btcs.com/builder,bin,-1900,-1800,0
+6,Builder+ www.btcs.com/builder,bin,-1800,-1700,0
+6,Builder+ www.btcs.com/builder,bin,-1700,-1600,0
+6,Builder+ www.btcs.com/builder,bin,-1600,-1500,0
+6,Builder+ www.btcs.com/builder,bin,-1500,-1400,0
+6,Builder+ www.btcs.com/builder,bin,-1400,-1300,0
+6,Builder+ www.btcs.com/builder,bin,-1300,-1200,0
+6,Builder+ www.btcs.com/builder,bin,-1200,-1100,0
+6,Builder+ www.btcs.com/builder,bin,-1100,-1000,0
+6,Builder+ www.btcs.com/builder,bin,-1000,-900,0
+6,Builder+ www.btcs.com/builder,bin,-900,-800,0
+6,Builder+ www.btcs.com/builder,bin,-800,-700,0
+6,Builder+ www.btcs.com/builder,bin,-700,-600,0
+6,Builder+ www.btcs.com/builder,bin,-600,-500,0
+6,Builder+ www.btcs.com/builder,bin,-500,-400,103742
+6,Builder+ www.btcs.com/builder,bin,-400,-300,106073
+6,Builder+ www.btcs.com/builder,bin,-300,-200,80964
+6,Builder+ www.btcs.com/builder,bin,-200,-100,64422
+6,Builder+ www.btcs.com/builder,bin,-100,0,56305
+6,Builder+ www.btcs.com/builder,bin,0,100,41295
+6,Builder+ www.btcs.com/builder,bin,100,200,39232
+6,Builder+ www.btcs.com/builder,bin,200,300,32722
+6,Builder+ www.btcs.com/builder,bin,300,400,29997
+6,Builder+ www.btcs.com/builder,bin,400,500,26693
+6,Builder+ www.btcs.com/builder,bin,500,600,32935
+6,Builder+ www.btcs.com/builder,bin,600,700,31561
+6,Builder+ www.btcs.com/builder,bin,700,800,22103
+6,Builder+ www.btcs.com/builder,bin,800,900,15564
+6,Builder+ www.btcs.com/builder,bin,900,1000,12470
+6,Builder+ www.btcs.com/builder,bin,1000,1100,10033
+6,Builder+ www.btcs.com/builder,bin,1100,1200,8223
+6,Builder+ www.btcs.com/builder,bin,1200,1300,6899
+6,Builder+ www.btcs.com/builder,bin,1300,1400,5334
+6,Builder+ www.btcs.com/builder,bin,1400,1500,4591
+6,Builder+ www.btcs.com/builder,bin,1500,1600,4722
+6,Builder+ www.btcs.com/builder,bin,1600,1700,4180
+6,Builder+ www.btcs.com/builder,bin,1700,1800,3637
+6,Builder+ www.btcs.com/builder,bin,1800,1900,3474
+6,Builder+ www.btcs.com/builder,bin,1900,2000,2857
+6,Builder+ www.btcs.com/builder,bin,2000,2100,2685
+6,Builder+ www.btcs.com/builder,bin,2100,2200,2353
+6,Builder+ www.btcs.com/builder,bin,2200,2300,1946
+6,Builder+ www.btcs.com/builder,bin,2300,2400,1771
+6,Builder+ www.btcs.com/builder,bin,2400,2500,1529
+6,Builder+ www.btcs.com/builder,bin,2500,2600,1306
+6,Builder+ www.btcs.com/builder,bin,2600,2700,1279
+6,Builder+ www.btcs.com/builder,bin,2700,2800,1114
+6,Builder+ www.btcs.com/builder,bin,2800,2900,970
+6,Builder+ www.btcs.com/builder,bin,2900,3000,709
+6,Builder+ www.btcs.com/builder,bin,3000,3100,288
+6,Builder+ www.btcs.com/builder,bin,3100,3200,26
+6,Builder+ www.btcs.com/builder,bin,3200,3300,9
+6,Builder+ www.btcs.com/builder,bin,3300,3400,7
+6,Builder+ www.btcs.com/builder,bin,3400,3500,0
+6,Builder+ www.btcs.com/builder,bin,3500,3600,0
+6,Builder+ www.btcs.com/builder,bin,3600,3700,0
+6,Builder+ www.btcs.com/builder,bin,3700,3800,0
+6,Builder+ www.btcs.com/builder,bin,3800,3900,0
+6,Builder+ www.btcs.com/builder,bin,3900,4000,0
+6,Builder+ www.btcs.com/builder,bin,4000,4100,0
+6,Builder+ www.btcs.com/builder,bin,4100,4200,0
+6,Builder+ www.btcs.com/builder,bin,4200,4300,0
+6,Builder+ www.btcs.com/builder,bin,4300,4400,0
+6,Builder+ www.btcs.com/builder,bin,4400,4500,0
+6,Builder+ www.btcs.com/builder,bin,4500,4600,0
+6,Builder+ www.btcs.com/builder,bin,4600,4700,0
+6,Builder+ www.btcs.com/builder,bin,4700,4800,0
+6,Builder+ www.btcs.com/builder,bin,4800,4900,0
+6,Builder+ www.btcs.com/builder,bin,4900,5000,0
+6,Builder+ www.btcs.com/builder,bin,5000,5100,0
+6,Builder+ www.btcs.com/builder,bin,5100,5200,0
+6,Builder+ www.btcs.com/builder,bin,5200,5300,0
+6,Builder+ www.btcs.com/builder,bin,5300,5400,0
+6,Builder+ www.btcs.com/builder,bin,5400,5500,0
+6,Builder+ www.btcs.com/builder,bin,5500,5600,0
+6,Builder+ www.btcs.com/builder,bin,5600,5700,0
+6,Builder+ www.btcs.com/builder,bin,5700,5800,0
+6,Builder+ www.btcs.com/builder,bin,5800,5900,0
+6,Builder+ www.btcs.com/builder,bin,5900,6000,0
+6,Builder+ www.btcs.com/builder,overflow,6000,,0
+7,bobTheBuilder.xyz,underflow,,-12000,0
+7,bobTheBuilder.xyz,bin,-12000,-11900,0
+7,bobTheBuilder.xyz,bin,-11900,-11800,0
+7,bobTheBuilder.xyz,bin,-11800,-11700,0
+7,bobTheBuilder.xyz,bin,-11700,-11600,0
+7,bobTheBuilder.xyz,bin,-11600,-11500,0
+7,bobTheBuilder.xyz,bin,-11500,-11400,0
+7,bobTheBuilder.xyz,bin,-11400,-11300,0
+7,bobTheBuilder.xyz,bin,-11300,-11200,0
+7,bobTheBuilder.xyz,bin,-11200,-11100,0
+7,bobTheBuilder.xyz,bin,-11100,-11000,0
+7,bobTheBuilder.xyz,bin,-11000,-10900,0
+7,bobTheBuilder.xyz,bin,-10900,-10800,0
+7,bobTheBuilder.xyz,bin,-10800,-10700,0
+7,bobTheBuilder.xyz,bin,-10700,-10600,0
+7,bobTheBuilder.xyz,bin,-10600,-10500,0
+7,bobTheBuilder.xyz,bin,-10500,-10400,0
+7,bobTheBuilder.xyz,bin,-10400,-10300,0
+7,bobTheBuilder.xyz,bin,-10300,-10200,0
+7,bobTheBuilder.xyz,bin,-10200,-10100,0
+7,bobTheBuilder.xyz,bin,-10100,-10000,0
+7,bobTheBuilder.xyz,bin,-10000,-9900,0
+7,bobTheBuilder.xyz,bin,-9900,-9800,0
+7,bobTheBuilder.xyz,bin,-9800,-9700,0
+7,bobTheBuilder.xyz,bin,-9700,-9600,0
+7,bobTheBuilder.xyz,bin,-9600,-9500,0
+7,bobTheBuilder.xyz,bin,-9500,-9400,0
+7,bobTheBuilder.xyz,bin,-9400,-9300,0
+7,bobTheBuilder.xyz,bin,-9300,-9200,0
+7,bobTheBuilder.xyz,bin,-9200,-9100,0
+7,bobTheBuilder.xyz,bin,-9100,-9000,0
+7,bobTheBuilder.xyz,bin,-9000,-8900,0
+7,bobTheBuilder.xyz,bin,-8900,-8800,0
+7,bobTheBuilder.xyz,bin,-8800,-8700,0
+7,bobTheBuilder.xyz,bin,-8700,-8600,0
+7,bobTheBuilder.xyz,bin,-8600,-8500,0
+7,bobTheBuilder.xyz,bin,-8500,-8400,0
+7,bobTheBuilder.xyz,bin,-8400,-8300,0
+7,bobTheBuilder.xyz,bin,-8300,-8200,0
+7,bobTheBuilder.xyz,bin,-8200,-8100,0
+7,bobTheBuilder.xyz,bin,-8100,-8000,0
+7,bobTheBuilder.xyz,bin,-8000,-7900,0
+7,bobTheBuilder.xyz,bin,-7900,-7800,0
+7,bobTheBuilder.xyz,bin,-7800,-7700,0
+7,bobTheBuilder.xyz,bin,-7700,-7600,0
+7,bobTheBuilder.xyz,bin,-7600,-7500,0
+7,bobTheBuilder.xyz,bin,-7500,-7400,0
+7,bobTheBuilder.xyz,bin,-7400,-7300,0
+7,bobTheBuilder.xyz,bin,-7300,-7200,0
+7,bobTheBuilder.xyz,bin,-7200,-7100,0
+7,bobTheBuilder.xyz,bin,-7100,-7000,0
+7,bobTheBuilder.xyz,bin,-7000,-6900,0
+7,bobTheBuilder.xyz,bin,-6900,-6800,0
+7,bobTheBuilder.xyz,bin,-6800,-6700,0
+7,bobTheBuilder.xyz,bin,-6700,-6600,0
+7,bobTheBuilder.xyz,bin,-6600,-6500,0
+7,bobTheBuilder.xyz,bin,-6500,-6400,0
+7,bobTheBuilder.xyz,bin,-6400,-6300,0
+7,bobTheBuilder.xyz,bin,-6300,-6200,0
+7,bobTheBuilder.xyz,bin,-6200,-6100,0
+7,bobTheBuilder.xyz,bin,-6100,-6000,0
+7,bobTheBuilder.xyz,bin,-6000,-5900,0
+7,bobTheBuilder.xyz,bin,-5900,-5800,0
+7,bobTheBuilder.xyz,bin,-5800,-5700,0
+7,bobTheBuilder.xyz,bin,-5700,-5600,0
+7,bobTheBuilder.xyz,bin,-5600,-5500,0
+7,bobTheBuilder.xyz,bin,-5500,-5400,0
+7,bobTheBuilder.xyz,bin,-5400,-5300,0
+7,bobTheBuilder.xyz,bin,-5300,-5200,0
+7,bobTheBuilder.xyz,bin,-5200,-5100,0
+7,bobTheBuilder.xyz,bin,-5100,-5000,0
+7,bobTheBuilder.xyz,bin,-5000,-4900,0
+7,bobTheBuilder.xyz,bin,-4900,-4800,0
+7,bobTheBuilder.xyz,bin,-4800,-4700,0
+7,bobTheBuilder.xyz,bin,-4700,-4600,0
+7,bobTheBuilder.xyz,bin,-4600,-4500,0
+7,bobTheBuilder.xyz,bin,-4500,-4400,0
+7,bobTheBuilder.xyz,bin,-4400,-4300,0
+7,bobTheBuilder.xyz,bin,-4300,-4200,0
+7,bobTheBuilder.xyz,bin,-4200,-4100,0
+7,bobTheBuilder.xyz,bin,-4100,-4000,0
+7,bobTheBuilder.xyz,bin,-4000,-3900,0
+7,bobTheBuilder.xyz,bin,-3900,-3800,0
+7,bobTheBuilder.xyz,bin,-3800,-3700,0
+7,bobTheBuilder.xyz,bin,-3700,-3600,0
+7,bobTheBuilder.xyz,bin,-3600,-3500,0
+7,bobTheBuilder.xyz,bin,-3500,-3400,0
+7,bobTheBuilder.xyz,bin,-3400,-3300,0
+7,bobTheBuilder.xyz,bin,-3300,-3200,0
+7,bobTheBuilder.xyz,bin,-3200,-3100,0
+7,bobTheBuilder.xyz,bin,-3100,-3000,0
+7,bobTheBuilder.xyz,bin,-3000,-2900,0
+7,bobTheBuilder.xyz,bin,-2900,-2800,0
+7,bobTheBuilder.xyz,bin,-2800,-2700,0
+7,bobTheBuilder.xyz,bin,-2700,-2600,0
+7,bobTheBuilder.xyz,bin,-2600,-2500,0
+7,bobTheBuilder.xyz,bin,-2500,-2400,0
+7,bobTheBuilder.xyz,bin,-2400,-2300,0
+7,bobTheBuilder.xyz,bin,-2300,-2200,0
+7,bobTheBuilder.xyz,bin,-2200,-2100,0
+7,bobTheBuilder.xyz,bin,-2100,-2000,3323
+7,bobTheBuilder.xyz,bin,-2000,-1900,2583
+7,bobTheBuilder.xyz,bin,-1900,-1800,866
+7,bobTheBuilder.xyz,bin,-1800,-1700,725
+7,bobTheBuilder.xyz,bin,-1700,-1600,671
+7,bobTheBuilder.xyz,bin,-1600,-1500,815
+7,bobTheBuilder.xyz,bin,-1500,-1400,890
+7,bobTheBuilder.xyz,bin,-1400,-1300,875
+7,bobTheBuilder.xyz,bin,-1300,-1200,707
+7,bobTheBuilder.xyz,bin,-1200,-1100,706
+7,bobTheBuilder.xyz,bin,-1100,-1000,673
+7,bobTheBuilder.xyz,bin,-1000,-900,488
+7,bobTheBuilder.xyz,bin,-900,-800,631
+7,bobTheBuilder.xyz,bin,-800,-700,598
+7,bobTheBuilder.xyz,bin,-700,-600,584
+7,bobTheBuilder.xyz,bin,-600,-500,619
+7,bobTheBuilder.xyz,bin,-500,-400,448
+7,bobTheBuilder.xyz,bin,-400,-300,319
+7,bobTheBuilder.xyz,bin,-300,-200,310
+7,bobTheBuilder.xyz,bin,-200,-100,319
+7,bobTheBuilder.xyz,bin,-100,0,1132
+7,bobTheBuilder.xyz,bin,0,100,477
+7,bobTheBuilder.xyz,bin,100,200,508
+7,bobTheBuilder.xyz,bin,200,300,929
+7,bobTheBuilder.xyz,bin,300,400,792
+7,bobTheBuilder.xyz,bin,400,500,716
+7,bobTheBuilder.xyz,bin,500,600,776
+7,bobTheBuilder.xyz,bin,600,700,683
+7,bobTheBuilder.xyz,bin,700,800,734
+7,bobTheBuilder.xyz,bin,800,900,1583
+7,bobTheBuilder.xyz,bin,900,1000,4596
+7,bobTheBuilder.xyz,bin,1000,1100,1731
+7,bobTheBuilder.xyz,bin,1100,1200,1148
+7,bobTheBuilder.xyz,bin,1200,1300,1469
+7,bobTheBuilder.xyz,bin,1300,1400,929
+7,bobTheBuilder.xyz,bin,1400,1500,808
+7,bobTheBuilder.xyz,bin,1500,1600,568
+7,bobTheBuilder.xyz,bin,1600,1700,688
+7,bobTheBuilder.xyz,bin,1700,1800,604
+7,bobTheBuilder.xyz,bin,1800,1900,445
+7,bobTheBuilder.xyz,bin,1900,2000,430
+7,bobTheBuilder.xyz,bin,2000,2100,394
+7,bobTheBuilder.xyz,bin,2100,2200,3007
+7,bobTheBuilder.xyz,bin,2200,2300,3964
+7,bobTheBuilder.xyz,bin,2300,2400,2959
+7,bobTheBuilder.xyz,bin,2400,2500,3820
+7,bobTheBuilder.xyz,bin,2500,2600,4523
+7,bobTheBuilder.xyz,bin,2600,2700,4293
+7,bobTheBuilder.xyz,bin,2700,2800,3634
+7,bobTheBuilder.xyz,bin,2800,2900,2533
+7,bobTheBuilder.xyz,bin,2900,3000,2459
+7,bobTheBuilder.xyz,bin,3000,3100,3784
+7,bobTheBuilder.xyz,bin,3100,3200,9006
+7,bobTheBuilder.xyz,bin,3200,3300,10670
+7,bobTheBuilder.xyz,bin,3300,3400,7448
+7,bobTheBuilder.xyz,bin,3400,3500,2841
+7,bobTheBuilder.xyz,bin,3500,3600,1052
+7,bobTheBuilder.xyz,bin,3600,3700,307
+7,bobTheBuilder.xyz,bin,3700,3800,83
+7,bobTheBuilder.xyz,bin,3800,3900,25
+7,bobTheBuilder.xyz,bin,3900,4000,20
+7,bobTheBuilder.xyz,bin,4000,4100,2
+7,bobTheBuilder.xyz,bin,4100,4200,0
+7,bobTheBuilder.xyz,bin,4200,4300,0
+7,bobTheBuilder.xyz,bin,4300,4400,0
+7,bobTheBuilder.xyz,bin,4400,4500,2
+7,bobTheBuilder.xyz,bin,4500,4600,1
+7,bobTheBuilder.xyz,bin,4600,4700,0
+7,bobTheBuilder.xyz,bin,4700,4800,0
+7,bobTheBuilder.xyz,bin,4800,4900,2
+7,bobTheBuilder.xyz,bin,4900,5000,0
+7,bobTheBuilder.xyz,bin,5000,5100,0
+7,bobTheBuilder.xyz,bin,5100,5200,0
+7,bobTheBuilder.xyz,bin,5200,5300,0
+7,bobTheBuilder.xyz,bin,5300,5400,0
+7,bobTheBuilder.xyz,bin,5400,5500,0
+7,bobTheBuilder.xyz,bin,5500,5600,0
+7,bobTheBuilder.xyz,bin,5600,5700,0
+7,bobTheBuilder.xyz,bin,5700,5800,0
+7,bobTheBuilder.xyz,bin,5800,5900,0
+7,bobTheBuilder.xyz,bin,5900,6000,0
+7,bobTheBuilder.xyz,overflow,6000,,0
+8,builder.ultrasound.money,underflow,,-12000,0
+8,builder.ultrasound.money,bin,-12000,-11900,0
+8,builder.ultrasound.money,bin,-11900,-11800,0
+8,builder.ultrasound.money,bin,-11800,-11700,0
+8,builder.ultrasound.money,bin,-11700,-11600,0
+8,builder.ultrasound.money,bin,-11600,-11500,0
+8,builder.ultrasound.money,bin,-11500,-11400,0
+8,builder.ultrasound.money,bin,-11400,-11300,0
+8,builder.ultrasound.money,bin,-11300,-11200,0
+8,builder.ultrasound.money,bin,-11200,-11100,0
+8,builder.ultrasound.money,bin,-11100,-11000,0
+8,builder.ultrasound.money,bin,-11000,-10900,0
+8,builder.ultrasound.money,bin,-10900,-10800,0
+8,builder.ultrasound.money,bin,-10800,-10700,0
+8,builder.ultrasound.money,bin,-10700,-10600,0
+8,builder.ultrasound.money,bin,-10600,-10500,0
+8,builder.ultrasound.money,bin,-10500,-10400,0
+8,builder.ultrasound.money,bin,-10400,-10300,0
+8,builder.ultrasound.money,bin,-10300,-10200,0
+8,builder.ultrasound.money,bin,-10200,-10100,0
+8,builder.ultrasound.money,bin,-10100,-10000,1
+8,builder.ultrasound.money,bin,-10000,-9900,0
+8,builder.ultrasound.money,bin,-9900,-9800,0
+8,builder.ultrasound.money,bin,-9800,-9700,1
+8,builder.ultrasound.money,bin,-9700,-9600,0
+8,builder.ultrasound.money,bin,-9600,-9500,1
+8,builder.ultrasound.money,bin,-9500,-9400,0
+8,builder.ultrasound.money,bin,-9400,-9300,0
+8,builder.ultrasound.money,bin,-9300,-9200,0
+8,builder.ultrasound.money,bin,-9200,-9100,0
+8,builder.ultrasound.money,bin,-9100,-9000,1
+8,builder.ultrasound.money,bin,-9000,-8900,4
+8,builder.ultrasound.money,bin,-8900,-8800,2
+8,builder.ultrasound.money,bin,-8800,-8700,5
+8,builder.ultrasound.money,bin,-8700,-8600,3
+8,builder.ultrasound.money,bin,-8600,-8500,3
+8,builder.ultrasound.money,bin,-8500,-8400,3
+8,builder.ultrasound.money,bin,-8400,-8300,5
+8,builder.ultrasound.money,bin,-8300,-8200,2
+8,builder.ultrasound.money,bin,-8200,-8100,2
+8,builder.ultrasound.money,bin,-8100,-8000,6
+8,builder.ultrasound.money,bin,-8000,-7900,2528
+8,builder.ultrasound.money,bin,-7900,-7800,2038
+8,builder.ultrasound.money,bin,-7800,-7700,529
+8,builder.ultrasound.money,bin,-7700,-7600,161
+8,builder.ultrasound.money,bin,-7600,-7500,79
+8,builder.ultrasound.money,bin,-7500,-7400,50
+8,builder.ultrasound.money,bin,-7400,-7300,34
+8,builder.ultrasound.money,bin,-7300,-7200,17
+8,builder.ultrasound.money,bin,-7200,-7100,10
+8,builder.ultrasound.money,bin,-7100,-7000,11
+8,builder.ultrasound.money,bin,-7000,-6900,11
+8,builder.ultrasound.money,bin,-6900,-6800,6
+8,builder.ultrasound.money,bin,-6800,-6700,6
+8,builder.ultrasound.money,bin,-6700,-6600,4
+8,builder.ultrasound.money,bin,-6600,-6500,2
+8,builder.ultrasound.money,bin,-6500,-6400,5
+8,builder.ultrasound.money,bin,-6400,-6300,5
+8,builder.ultrasound.money,bin,-6300,-6200,2
+8,builder.ultrasound.money,bin,-6200,-6100,2
+8,builder.ultrasound.money,bin,-6100,-6000,1
+8,builder.ultrasound.money,bin,-6000,-5900,2
+8,builder.ultrasound.money,bin,-5900,-5800,2
+8,builder.ultrasound.money,bin,-5800,-5700,4
+8,builder.ultrasound.money,bin,-5700,-5600,2
+8,builder.ultrasound.money,bin,-5600,-5500,4
+8,builder.ultrasound.money,bin,-5500,-5400,1
+8,builder.ultrasound.money,bin,-5400,-5300,1
+8,builder.ultrasound.money,bin,-5300,-5200,0
+8,builder.ultrasound.money,bin,-5200,-5100,1
+8,builder.ultrasound.money,bin,-5100,-5000,1
+8,builder.ultrasound.money,bin,-5000,-4900,1
+8,builder.ultrasound.money,bin,-4900,-4800,0
+8,builder.ultrasound.money,bin,-4800,-4700,0
+8,builder.ultrasound.money,bin,-4700,-4600,1
+8,builder.ultrasound.money,bin,-4600,-4500,1
+8,builder.ultrasound.money,bin,-4500,-4400,0
+8,builder.ultrasound.money,bin,-4400,-4300,1
+8,builder.ultrasound.money,bin,-4300,-4200,0
+8,builder.ultrasound.money,bin,-4200,-4100,1
+8,builder.ultrasound.money,bin,-4100,-4000,0
+8,builder.ultrasound.money,bin,-4000,-3900,0
+8,builder.ultrasound.money,bin,-3900,-3800,0
+8,builder.ultrasound.money,bin,-3800,-3700,0
+8,builder.ultrasound.money,bin,-3700,-3600,0
+8,builder.ultrasound.money,bin,-3600,-3500,0
+8,builder.ultrasound.money,bin,-3500,-3400,1
+8,builder.ultrasound.money,bin,-3400,-3300,2
+8,builder.ultrasound.money,bin,-3300,-3200,0
+8,builder.ultrasound.money,bin,-3200,-3100,0
+8,builder.ultrasound.money,bin,-3100,-3000,0
+8,builder.ultrasound.money,bin,-3000,-2900,0
+8,builder.ultrasound.money,bin,-2900,-2800,0
+8,builder.ultrasound.money,bin,-2800,-2700,0
+8,builder.ultrasound.money,bin,-2700,-2600,0
+8,builder.ultrasound.money,bin,-2600,-2500,0
+8,builder.ultrasound.money,bin,-2500,-2400,0
+8,builder.ultrasound.money,bin,-2400,-2300,0
+8,builder.ultrasound.money,bin,-2300,-2200,0
+8,builder.ultrasound.money,bin,-2200,-2100,0
+8,builder.ultrasound.money,bin,-2100,-2000,0
+8,builder.ultrasound.money,bin,-2000,-1900,0
+8,builder.ultrasound.money,bin,-1900,-1800,2
+8,builder.ultrasound.money,bin,-1800,-1700,0
+8,builder.ultrasound.money,bin,-1700,-1600,0
+8,builder.ultrasound.money,bin,-1600,-1500,0
+8,builder.ultrasound.money,bin,-1500,-1400,0
+8,builder.ultrasound.money,bin,-1400,-1300,0
+8,builder.ultrasound.money,bin,-1300,-1200,0
+8,builder.ultrasound.money,bin,-1200,-1100,0
+8,builder.ultrasound.money,bin,-1100,-1000,123
+8,builder.ultrasound.money,bin,-1000,-900,529450
+8,builder.ultrasound.money,bin,-900,-800,460242
+8,builder.ultrasound.money,bin,-800,-700,368562
+8,builder.ultrasound.money,bin,-700,-600,326941
+8,builder.ultrasound.money,bin,-600,-500,278012
+8,builder.ultrasound.money,bin,-500,-400,131450
+8,builder.ultrasound.money,bin,-400,-300,34693
+8,builder.ultrasound.money,bin,-300,-200,20856
+8,builder.ultrasound.money,bin,-200,-100,16583
+8,builder.ultrasound.money,bin,-100,0,13566
+8,builder.ultrasound.money,bin,0,100,13632
+8,builder.ultrasound.money,bin,100,200,14832
+8,builder.ultrasound.money,bin,200,300,13443
+8,builder.ultrasound.money,bin,300,400,11646
+8,builder.ultrasound.money,bin,400,500,10041
+8,builder.ultrasound.money,bin,500,600,26551
+8,builder.ultrasound.money,bin,600,700,17176
+8,builder.ultrasound.money,bin,700,800,13209
+8,builder.ultrasound.money,bin,800,900,9876
+8,builder.ultrasound.money,bin,900,1000,7480
+8,builder.ultrasound.money,bin,1000,1100,5971
+8,builder.ultrasound.money,bin,1100,1200,4555
+8,builder.ultrasound.money,bin,1200,1300,3902
+8,builder.ultrasound.money,bin,1300,1400,2824
+8,builder.ultrasound.money,bin,1400,1500,3159
+8,builder.ultrasound.money,bin,1500,1600,2547
+8,builder.ultrasound.money,bin,1600,1700,1833
+8,builder.ultrasound.money,bin,1700,1800,2065
+8,builder.ultrasound.money,bin,1800,1900,1528
+8,builder.ultrasound.money,bin,1900,2000,1441
+8,builder.ultrasound.money,bin,2000,2100,2930
+8,builder.ultrasound.money,bin,2100,2200,3418
+8,builder.ultrasound.money,bin,2200,2300,2343
+8,builder.ultrasound.money,bin,2300,2400,1952
+8,builder.ultrasound.money,bin,2400,2500,1557
+8,builder.ultrasound.money,bin,2500,2600,840
+8,builder.ultrasound.money,bin,2600,2700,983
+8,builder.ultrasound.money,bin,2700,2800,862
+8,builder.ultrasound.money,bin,2800,2900,630
+8,builder.ultrasound.money,bin,2900,3000,707
+8,builder.ultrasound.money,bin,3000,3100,316
+8,builder.ultrasound.money,bin,3100,3200,259
+8,builder.ultrasound.money,bin,3200,3300,213
+8,builder.ultrasound.money,bin,3300,3400,203
+8,builder.ultrasound.money,bin,3400,3500,186
+8,builder.ultrasound.money,bin,3500,3600,114
+8,builder.ultrasound.money,bin,3600,3700,73
+8,builder.ultrasound.money,bin,3700,3800,26
+8,builder.ultrasound.money,bin,3800,3900,9
+8,builder.ultrasound.money,bin,3900,4000,9
+8,builder.ultrasound.money,bin,4000,4100,0
+8,builder.ultrasound.money,bin,4100,4200,0
+8,builder.ultrasound.money,bin,4200,4300,0
+8,builder.ultrasound.money,bin,4300,4400,0
+8,builder.ultrasound.money,bin,4400,4500,0
+8,builder.ultrasound.money,bin,4500,4600,0
+8,builder.ultrasound.money,bin,4600,4700,0
+8,builder.ultrasound.money,bin,4700,4800,0
+8,builder.ultrasound.money,bin,4800,4900,0
+8,builder.ultrasound.money,bin,4900,5000,0
+8,builder.ultrasound.money,bin,5000,5100,0
+8,builder.ultrasound.money,bin,5100,5200,0
+8,builder.ultrasound.money,bin,5200,5300,0
+8,builder.ultrasound.money,bin,5300,5400,0
+8,builder.ultrasound.money,bin,5400,5500,0
+8,builder.ultrasound.money,bin,5500,5600,0
+8,builder.ultrasound.money,bin,5600,5700,0
+8,builder.ultrasound.money,bin,5700,5800,0
+8,builder.ultrasound.money,bin,5800,5900,0
+8,builder.ultrasound.money,bin,5900,6000,0
+8,builder.ultrasound.money,overflow,6000,,0
+9,ethgas-fast-rpc docs.ethgas.com,underflow,,-12000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-12000,-11900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-11900,-11800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-11800,-11700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-11700,-11600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-11600,-11500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-11500,-11400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-11400,-11300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-11300,-11200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-11200,-11100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-11100,-11000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-11000,-10900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-10900,-10800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-10800,-10700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-10700,-10600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-10600,-10500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-10500,-10400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-10400,-10300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-10300,-10200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-10200,-10100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-10100,-10000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-10000,-9900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-9900,-9800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-9800,-9700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-9700,-9600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-9600,-9500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-9500,-9400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-9400,-9300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-9300,-9200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-9200,-9100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-9100,-9000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-9000,-8900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-8900,-8800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-8800,-8700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-8700,-8600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-8600,-8500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-8500,-8400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-8400,-8300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-8300,-8200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-8200,-8100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-8100,-8000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-8000,-7900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-7900,-7800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-7800,-7700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-7700,-7600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-7600,-7500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-7500,-7400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-7400,-7300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-7300,-7200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-7200,-7100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-7100,-7000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-7000,-6900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-6900,-6800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-6800,-6700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-6700,-6600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-6600,-6500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-6500,-6400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-6400,-6300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-6300,-6200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-6200,-6100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-6100,-6000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-6000,-5900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-5900,-5800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-5800,-5700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-5700,-5600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-5600,-5500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-5500,-5400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-5400,-5300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-5300,-5200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-5200,-5100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-5100,-5000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-5000,-4900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-4900,-4800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-4800,-4700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-4700,-4600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-4600,-4500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-4500,-4400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-4400,-4300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-4300,-4200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-4200,-4100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-4100,-4000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-4000,-3900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-3900,-3800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-3800,-3700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-3700,-3600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-3600,-3500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-3500,-3400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-3400,-3300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-3300,-3200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-3200,-3100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-3100,-3000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-3000,-2900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-2900,-2800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-2800,-2700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-2700,-2600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-2600,-2500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-2500,-2400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-2400,-2300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-2300,-2200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-2200,-2100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-2100,-2000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,-2000,-1900,98
+9,ethgas-fast-rpc docs.ethgas.com,bin,-1900,-1800,299
+9,ethgas-fast-rpc docs.ethgas.com,bin,-1800,-1700,360
+9,ethgas-fast-rpc docs.ethgas.com,bin,-1700,-1600,360
+9,ethgas-fast-rpc docs.ethgas.com,bin,-1600,-1500,379
+9,ethgas-fast-rpc docs.ethgas.com,bin,-1500,-1400,388
+9,ethgas-fast-rpc docs.ethgas.com,bin,-1400,-1300,409
+9,ethgas-fast-rpc docs.ethgas.com,bin,-1300,-1200,429
+9,ethgas-fast-rpc docs.ethgas.com,bin,-1200,-1100,457
+9,ethgas-fast-rpc docs.ethgas.com,bin,-1100,-1000,449
+9,ethgas-fast-rpc docs.ethgas.com,bin,-1000,-900,443
+9,ethgas-fast-rpc docs.ethgas.com,bin,-900,-800,383
+9,ethgas-fast-rpc docs.ethgas.com,bin,-800,-700,356
+9,ethgas-fast-rpc docs.ethgas.com,bin,-700,-600,347
+9,ethgas-fast-rpc docs.ethgas.com,bin,-600,-500,324
+9,ethgas-fast-rpc docs.ethgas.com,bin,-500,-400,226
+9,ethgas-fast-rpc docs.ethgas.com,bin,-400,-300,67
+9,ethgas-fast-rpc docs.ethgas.com,bin,-300,-200,45
+9,ethgas-fast-rpc docs.ethgas.com,bin,-200,-100,33
+9,ethgas-fast-rpc docs.ethgas.com,bin,-100,0,25
+9,ethgas-fast-rpc docs.ethgas.com,bin,0,100,23
+9,ethgas-fast-rpc docs.ethgas.com,bin,100,200,29
+9,ethgas-fast-rpc docs.ethgas.com,bin,200,300,21
+9,ethgas-fast-rpc docs.ethgas.com,bin,300,400,25
+9,ethgas-fast-rpc docs.ethgas.com,bin,400,500,24
+9,ethgas-fast-rpc docs.ethgas.com,bin,500,600,17
+9,ethgas-fast-rpc docs.ethgas.com,bin,600,700,9
+9,ethgas-fast-rpc docs.ethgas.com,bin,700,800,8
+9,ethgas-fast-rpc docs.ethgas.com,bin,800,900,12
+9,ethgas-fast-rpc docs.ethgas.com,bin,900,1000,6
+9,ethgas-fast-rpc docs.ethgas.com,bin,1000,1100,9
+9,ethgas-fast-rpc docs.ethgas.com,bin,1100,1200,5
+9,ethgas-fast-rpc docs.ethgas.com,bin,1200,1300,6
+9,ethgas-fast-rpc docs.ethgas.com,bin,1300,1400,3
+9,ethgas-fast-rpc docs.ethgas.com,bin,1400,1500,3
+9,ethgas-fast-rpc docs.ethgas.com,bin,1500,1600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,1600,1700,1
+9,ethgas-fast-rpc docs.ethgas.com,bin,1700,1800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,1800,1900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,1900,2000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,2000,2100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,2100,2200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,2200,2300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,2300,2400,2
+9,ethgas-fast-rpc docs.ethgas.com,bin,2400,2500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,2500,2600,2
+9,ethgas-fast-rpc docs.ethgas.com,bin,2600,2700,1
+9,ethgas-fast-rpc docs.ethgas.com,bin,2700,2800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,2800,2900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,2900,3000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,3000,3100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,3100,3200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,3200,3300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,3300,3400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,3400,3500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,3500,3600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,3600,3700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,3700,3800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,3800,3900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,3900,4000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,4000,4100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,4100,4200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,4200,4300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,4300,4400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,4400,4500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,4500,4600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,4600,4700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,4700,4800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,4800,4900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,4900,5000,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,5000,5100,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,5100,5200,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,5200,5300,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,5300,5400,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,5400,5500,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,5500,5600,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,5600,5700,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,5700,5800,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,5800,5900,0
+9,ethgas-fast-rpc docs.ethgas.com,bin,5900,6000,0
+9,ethgas-fast-rpc docs.ethgas.com,overflow,6000,,0
+10,Powered by bloXroute,underflow,,-12000,0
+10,Powered by bloXroute,bin,-12000,-11900,0
+10,Powered by bloXroute,bin,-11900,-11800,0
+10,Powered by bloXroute,bin,-11800,-11700,0
+10,Powered by bloXroute,bin,-11700,-11600,0
+10,Powered by bloXroute,bin,-11600,-11500,0
+10,Powered by bloXroute,bin,-11500,-11400,0
+10,Powered by bloXroute,bin,-11400,-11300,0
+10,Powered by bloXroute,bin,-11300,-11200,0
+10,Powered by bloXroute,bin,-11200,-11100,0
+10,Powered by bloXroute,bin,-11100,-11000,0
+10,Powered by bloXroute,bin,-11000,-10900,0
+10,Powered by bloXroute,bin,-10900,-10800,0
+10,Powered by bloXroute,bin,-10800,-10700,0
+10,Powered by bloXroute,bin,-10700,-10600,0
+10,Powered by bloXroute,bin,-10600,-10500,0
+10,Powered by bloXroute,bin,-10500,-10400,0
+10,Powered by bloXroute,bin,-10400,-10300,0
+10,Powered by bloXroute,bin,-10300,-10200,0
+10,Powered by bloXroute,bin,-10200,-10100,0
+10,Powered by bloXroute,bin,-10100,-10000,0
+10,Powered by bloXroute,bin,-10000,-9900,0
+10,Powered by bloXroute,bin,-9900,-9800,0
+10,Powered by bloXroute,bin,-9800,-9700,0
+10,Powered by bloXroute,bin,-9700,-9600,0
+10,Powered by bloXroute,bin,-9600,-9500,0
+10,Powered by bloXroute,bin,-9500,-9400,0
+10,Powered by bloXroute,bin,-9400,-9300,0
+10,Powered by bloXroute,bin,-9300,-9200,0
+10,Powered by bloXroute,bin,-9200,-9100,0
+10,Powered by bloXroute,bin,-9100,-9000,0
+10,Powered by bloXroute,bin,-9000,-8900,0
+10,Powered by bloXroute,bin,-8900,-8800,0
+10,Powered by bloXroute,bin,-8800,-8700,0
+10,Powered by bloXroute,bin,-8700,-8600,0
+10,Powered by bloXroute,bin,-8600,-8500,0
+10,Powered by bloXroute,bin,-8500,-8400,0
+10,Powered by bloXroute,bin,-8400,-8300,0
+10,Powered by bloXroute,bin,-8300,-8200,0
+10,Powered by bloXroute,bin,-8200,-8100,0
+10,Powered by bloXroute,bin,-8100,-8000,0
+10,Powered by bloXroute,bin,-8000,-7900,3239
+10,Powered by bloXroute,bin,-7900,-7800,18454
+10,Powered by bloXroute,bin,-7800,-7700,20198
+10,Powered by bloXroute,bin,-7700,-7600,20715
+10,Powered by bloXroute,bin,-7600,-7500,21664
+10,Powered by bloXroute,bin,-7500,-7400,20327
+10,Powered by bloXroute,bin,-7400,-7300,21002
+10,Powered by bloXroute,bin,-7300,-7200,23459
+10,Powered by bloXroute,bin,-7200,-7100,22630
+10,Powered by bloXroute,bin,-7100,-7000,22654
+10,Powered by bloXroute,bin,-7000,-6900,24060
+10,Powered by bloXroute,bin,-6900,-6800,22173
+10,Powered by bloXroute,bin,-6800,-6700,22144
+10,Powered by bloXroute,bin,-6700,-6600,23527
+10,Powered by bloXroute,bin,-6600,-6500,21847
+10,Powered by bloXroute,bin,-6500,-6400,21295
+10,Powered by bloXroute,bin,-6400,-6300,21614
+10,Powered by bloXroute,bin,-6300,-6200,21435
+10,Powered by bloXroute,bin,-6200,-6100,21471
+10,Powered by bloXroute,bin,-6100,-6000,22463
+10,Powered by bloXroute,bin,-6000,-5900,21577
+10,Powered by bloXroute,bin,-5900,-5800,20803
+10,Powered by bloXroute,bin,-5800,-5700,22437
+10,Powered by bloXroute,bin,-5700,-5600,22128
+10,Powered by bloXroute,bin,-5600,-5500,21953
+10,Powered by bloXroute,bin,-5500,-5400,22805
+10,Powered by bloXroute,bin,-5400,-5300,23281
+10,Powered by bloXroute,bin,-5300,-5200,23672
+10,Powered by bloXroute,bin,-5200,-5100,23370
+10,Powered by bloXroute,bin,-5100,-5000,22157
+10,Powered by bloXroute,bin,-5000,-4900,20839
+10,Powered by bloXroute,bin,-4900,-4800,20595
+10,Powered by bloXroute,bin,-4800,-4700,21700
+10,Powered by bloXroute,bin,-4700,-4600,21183
+10,Powered by bloXroute,bin,-4600,-4500,21416
+10,Powered by bloXroute,bin,-4500,-4400,20773
+10,Powered by bloXroute,bin,-4400,-4300,19976
+10,Powered by bloXroute,bin,-4300,-4200,20645
+10,Powered by bloXroute,bin,-4200,-4100,20175
+10,Powered by bloXroute,bin,-4100,-4000,19934
+10,Powered by bloXroute,bin,-4000,-3900,19909
+10,Powered by bloXroute,bin,-3900,-3800,18634
+10,Powered by bloXroute,bin,-3800,-3700,16478
+10,Powered by bloXroute,bin,-3700,-3600,14897
+10,Powered by bloXroute,bin,-3600,-3500,13563
+10,Powered by bloXroute,bin,-3500,-3400,12947
+10,Powered by bloXroute,bin,-3400,-3300,12806
+10,Powered by bloXroute,bin,-3300,-3200,13080
+10,Powered by bloXroute,bin,-3200,-3100,13020
+10,Powered by bloXroute,bin,-3100,-3000,13182
+10,Powered by bloXroute,bin,-3000,-2900,13144
+10,Powered by bloXroute,bin,-2900,-2800,12553
+10,Powered by bloXroute,bin,-2800,-2700,13032
+10,Powered by bloXroute,bin,-2700,-2600,12784
+10,Powered by bloXroute,bin,-2600,-2500,12574
+10,Powered by bloXroute,bin,-2500,-2400,12657
+10,Powered by bloXroute,bin,-2400,-2300,12169
+10,Powered by bloXroute,bin,-2300,-2200,12143
+10,Powered by bloXroute,bin,-2200,-2100,12669
+10,Powered by bloXroute,bin,-2100,-2000,12593
+10,Powered by bloXroute,bin,-2000,-1900,12670
+10,Powered by bloXroute,bin,-1900,-1800,17616
+10,Powered by bloXroute,bin,-1800,-1700,17433
+10,Powered by bloXroute,bin,-1700,-1600,16550
+10,Powered by bloXroute,bin,-1600,-1500,16086
+10,Powered by bloXroute,bin,-1500,-1400,15241
+10,Powered by bloXroute,bin,-1400,-1300,15399
+10,Powered by bloXroute,bin,-1300,-1200,16390
+10,Powered by bloXroute,bin,-1200,-1100,15968
+10,Powered by bloXroute,bin,-1100,-1000,16401
+10,Powered by bloXroute,bin,-1000,-900,7685
+10,Powered by bloXroute,bin,-900,-800,5743
+10,Powered by bloXroute,bin,-800,-700,6287
+10,Powered by bloXroute,bin,-700,-600,5804
+10,Powered by bloXroute,bin,-600,-500,5411
+10,Powered by bloXroute,bin,-500,-400,2795
+10,Powered by bloXroute,bin,-400,-300,629
+10,Powered by bloXroute,bin,-300,-200,415
+10,Powered by bloXroute,bin,-200,-100,372
+10,Powered by bloXroute,bin,-100,0,422
+10,Powered by bloXroute,bin,0,100,392
+10,Powered by bloXroute,bin,100,200,512
+10,Powered by bloXroute,bin,200,300,378
+10,Powered by bloXroute,bin,300,400,277
+10,Powered by bloXroute,bin,400,500,296
+10,Powered by bloXroute,bin,500,600,191
+10,Powered by bloXroute,bin,600,700,90
+10,Powered by bloXroute,bin,700,800,57
+10,Powered by bloXroute,bin,800,900,30
+10,Powered by bloXroute,bin,900,1000,16
+10,Powered by bloXroute,bin,1000,1100,23
+10,Powered by bloXroute,bin,1100,1200,19
+10,Powered by bloXroute,bin,1200,1300,20
+10,Powered by bloXroute,bin,1300,1400,11
+10,Powered by bloXroute,bin,1400,1500,14
+10,Powered by bloXroute,bin,1500,1600,21
+10,Powered by bloXroute,bin,1600,1700,12
+10,Powered by bloXroute,bin,1700,1800,17
+10,Powered by bloXroute,bin,1800,1900,10
+10,Powered by bloXroute,bin,1900,2000,14
+10,Powered by bloXroute,bin,2000,2100,9
+10,Powered by bloXroute,bin,2100,2200,4
+10,Powered by bloXroute,bin,2200,2300,4
+10,Powered by bloXroute,bin,2300,2400,2
+10,Powered by bloXroute,bin,2400,2500,3
+10,Powered by bloXroute,bin,2500,2600,1
+10,Powered by bloXroute,bin,2600,2700,0
+10,Powered by bloXroute,bin,2700,2800,3
+10,Powered by bloXroute,bin,2800,2900,1
+10,Powered by bloXroute,bin,2900,3000,3
+10,Powered by bloXroute,bin,3000,3100,6
+10,Powered by bloXroute,bin,3100,3200,5
+10,Powered by bloXroute,bin,3200,3300,2
+10,Powered by bloXroute,bin,3300,3400,1
+10,Powered by bloXroute,bin,3400,3500,1
+10,Powered by bloXroute,bin,3500,3600,1
+10,Powered by bloXroute,bin,3600,3700,0
+10,Powered by bloXroute,bin,3700,3800,0
+10,Powered by bloXroute,bin,3800,3900,0
+10,Powered by bloXroute,bin,3900,4000,0
+10,Powered by bloXroute,bin,4000,4100,0
+10,Powered by bloXroute,bin,4100,4200,0
+10,Powered by bloXroute,bin,4200,4300,0
+10,Powered by bloXroute,bin,4300,4400,0
+10,Powered by bloXroute,bin,4400,4500,0
+10,Powered by bloXroute,bin,4500,4600,0
+10,Powered by bloXroute,bin,4600,4700,0
+10,Powered by bloXroute,bin,4700,4800,0
+10,Powered by bloXroute,bin,4800,4900,0
+10,Powered by bloXroute,bin,4900,5000,0
+10,Powered by bloXroute,bin,5000,5100,0
+10,Powered by bloXroute,bin,5100,5200,0
+10,Powered by bloXroute,bin,5200,5300,0
+10,Powered by bloXroute,bin,5300,5400,0
+10,Powered by bloXroute,bin,5400,5500,0
+10,Powered by bloXroute,bin,5500,5600,0
+10,Powered by bloXroute,bin,5600,5700,0
+10,Powered by bloXroute,bin,5700,5800,0
+10,Powered by bloXroute,bin,5800,5900,0
+10,Powered by bloXroute,bin,5900,6000,0
+10,Powered by bloXroute,overflow,6000,,0

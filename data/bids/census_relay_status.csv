@@ -1,0 +1,13 @@
+relay,status,slots,slots_with_rows,rows
+aestus,200,300,206,326613
+agnostic,200,300,191,75940
+bloxroute_max_profit,error: <urlopen error [Errno -2] Name or service not known>,31,0,0
+bloxroute_max_profit,missing,269,0,0
+bloxroute_regulated,200,300,275,663091
+btcs,200,300,0,0
+eden,error: <urlopen error [Errno -2] Name or service not known>,31,0,0
+eden,missing,269,0,0
+ethgas,200,300,7,1329
+flashbots,200,300,279,50813
+titan,200,300,285,671567
+ultrasound,200,300,291,642173
