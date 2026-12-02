@@ -20,7 +20,7 @@ figures/security/ The figures as included in the paper
 | Share of entity-slot observations in which free balance is too small, per ePBS rule | `plots/security/plot_capital_barrier.py` | `d0_binding_grid.csv` |
 | Free balance the ten largest entities need under the bid limit | `plots/security/plot_capital_entities.py` | `d0_bidlimit_top_entities.csv`, `builder_shares.csv` |
 | Improving-bid arrival time per builder entity | `plots/security/plot_arrival_entities.py` | `arrival_by_entity.csv`, `arrival_by_entity_hist.csv` |
-| Free balance for the value cap against the replenishment lag | `plots/security/plot_consecutive_float.py` | `d0_collateral_top_entities.csv` |
+| Balance $s$ for the value cap, including the consecutive-win float, against the replenishment lag | `plots/security/plot_consecutive_float.py` | `d0_collateral_top_entities.csv` |
 | Share of proposer revenue lost to suppression | `plots/security/plot_suppression_gap.py` | `suppression_gap_curve.csv` |
 
 ## Requirements

@@ -89,7 +89,7 @@ def main():
     ax.set_xlim(0.8, 9000)
     ax.set_ylim(0.8, 1800)
     ax.set_xlabel("Replenishment lag (slots)")
-    ax.set_ylabel("Required free balance $f$ (ETH)")
+    ax.set_ylabel("Required balance $s$ (ETH)")
     ax.grid(True, which="major", axis="both")
     # legend in the empty band between the lowest entity and the others
     ax.legend(loc="center", bbox_to_anchor=(0.5, 0.2), ncol=3,

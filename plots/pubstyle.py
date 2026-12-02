@@ -79,6 +79,11 @@ def apply():
         "legend.handletextpad": 0.5,
         "legend.borderaxespad": 0.3,
         "text.color": INK,
+        "mathtext.fontset": "custom",
+        "mathtext.rm": "Arial",
+        "mathtext.it": "Arial:italic",
+        "mathtext.bf": "Arial:bold",
+        "mathtext.sf": "Arial",
         "pdf.fonttype": 42,
         "ps.fonttype": 42,
     })
