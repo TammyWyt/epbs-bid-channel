@@ -3,8 +3,10 @@ Consecutive-win float (D0): free balance a builder needs to keep bidding under
 the value cap, as a function of how long it takes to replenish spent winnings.
 
 Each line is one of the ten largest builder entities. The requirement at a
-one-slot lag (re-deposit inside the next payload) equals the entity's largest
-single bid plus the 1 ETH reserve; longer lags add the payments of consecutive
+one-slot lag (re-deposit inside the next payload) is at least the entity's largest
+single bid plus the 1 ETH reserve; it equals that for Titan and exceeds it for
+BuilderNet (221.8 vs. 183.4 ETH) and builder.ultrasound.money (84.2 vs. 59.2 ETH).
+Longer lags add the payments of consecutive
 wins that are spent but not yet replenished. The four entities whose
 requirement grows the most are highlighted; the rest are recessive grey.
 
@@ -21,7 +23,7 @@ import matplotlib.pyplot as plt
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent.parent
 sys.path.insert(0, str(SCRIPT_DIR.parent))
-from pubstyle import apply, BLUE, ORANGE, GREEN, RED, GREY, INK, COL_W  # noqa: E402
+from pubstyle import apply, BLUE, ORANGE, GREEN, PURPLE, GREY, INK, COL_W  # noqa: E402
 
 DATA_PATH = PROJECT_ROOT / "data" / "bids" / "d0_collateral_top_entities.csv"
 OUT_PATH = PROJECT_ROOT / "figures" / "security" / "consecutive_float.pdf"
@@ -31,14 +33,14 @@ WINDOWS = [1, 2, 8, 32, 64, 300, 7200]
 SHORT = {
     "Titan (titanbuilder.xyz)": "Titan",
     "BuilderNet": "BuilderNet",
-    "builder.ultrasound.money": "ultrasound.money",
+    "builder.ultrasound.money": "builder.ultrasound.money",
     "Quasar (quasar.win)": "Quasar",
 }
 HIGHLIGHT = {
-    "Titan (titanbuilder.xyz)": (BLUE, "o"),
-    "BuilderNet": (ORANGE, "s"),
-    "builder.ultrasound.money": (GREEN, "^"),
-    "Quasar (quasar.win)": (RED, "D"),
+    "Titan (titanbuilder.xyz)": (BLUE, "o", "-"),
+    "BuilderNet": (ORANGE, "s", (0, (5, 1.6))),
+    "builder.ultrasound.money": (GREEN, "^", (0, (1, 1.2))),
+    "Quasar (quasar.win)": (PURPLE, "D", (0, (3, 1.2, 1, 1.2))),
 }
 
 
@@ -62,19 +64,19 @@ def main():
                 label="Other top-10" if not any(
                     l.get_label() == "Other top-10" for l in ax.lines) else None)
 
-    for name, (color, mk) in HIGHLIGHT.items():
+    for name, (color, mk, ls) in HIGHLIGHT.items():
         row = df[df["entity"] == name].iloc[0]
         y = row[cols].astype(float).values
-        ax.plot(WINDOWS, y, color=color, marker=mk, markersize=3.4,
-                markeredgewidth=0, linewidth=1.5, zorder=3, label=SHORT[name])
+        ax.plot(WINDOWS, y, color=color, marker=mk, markersize=3.4, linestyle=ls,
+                markeredgewidth=0, linewidth=1.3, zorder=3, label=SHORT[name])
 
     # annotate the two numbers quoted in the text for the largest builder
     titan = df[df["entity"] == "Titan (titanbuilder.xyz)"].iloc[0]
     for w, xt, yt in [(1, 1.9, 300), (64, 64, 900)]:
         v = float(titan[f"req_w{w}"])
         ax.annotate(f"{v:.1f}", (w, v), xytext=(xt, yt), ha="center", va="bottom",
-                    fontsize=6.5, color=BLUE,
-                    arrowprops=dict(arrowstyle="-", color=BLUE, linewidth=0.6,
+                    fontsize=6.5, color=INK,
+                    arrowprops=dict(arrowstyle="-", color=INK, linewidth=0.6,
                                     shrinkA=0, shrinkB=2))
 
     ax.axvline(64, color=INK, linestyle=(0, (1, 1.5)), linewidth=0.8, zorder=0)

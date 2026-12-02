@@ -13,6 +13,12 @@ Figure text stays at or below 7 pt so it never reads larger than the 8 pt
 captions of the IEEEtran build (Arial at 7 pt matches Times at 8 pt).
 Identity within a related family of curves is carried by linestyle and marker,
 not by near-identical hues.
+
+Within a plot, series a reader must tell apart (e.g. the highlighted builders
+in consecutive_float.pdf) get distinct palette hues, with linestyle and marker
+as a redundant cue for print. BLUE is the lead series of every plot. RED is kept
+for the adversary and attack surfaces in the TikZ figures and Table 4, so plots
+use the other hues.
 """
 
 import matplotlib as mpl
@@ -21,7 +27,7 @@ import matplotlib as mpl
 BLUE = "#0173B2"
 ORANGE = "#DE8F05"
 GREEN = "#029E73"
-RED = "#D55E00"
+RED = "#C0392B"
 PURPLE = "#CC78BC"
 PALETTE = [BLUE, ORANGE, GREEN, RED, PURPLE]
 

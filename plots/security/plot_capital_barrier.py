@@ -58,8 +58,8 @@ def main():
         mask = y > 0  # log-y cannot show exact zeros
         ax.plot(
             x[mask], y[mask],
-            color=color, linestyle=ls, marker=mk, markersize=3.6,
-            markeredgewidth=0, linewidth=1.5, label=label,
+            color=color, linestyle=ls, marker=mk, markersize=3.0,
+            markeredgewidth=0, linewidth=1.0, label=label,
             zorder=3 if color != GREY else 2,
         )
 

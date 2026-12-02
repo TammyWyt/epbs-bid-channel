@@ -42,10 +42,10 @@ def main():
 
     ax.fill_between(a.delta_s, a.frac_p25 * 100, a.frac_p75 * 100, color=BLUE, alpha=0.18,
                     linewidth=0, label="Archive, interquartile range")
-    ax.plot(a.delta_s, a.frac_p50 * 100, color=BLUE, linewidth=1.5, label="Archive, median slot")
-    ax.plot(a.delta_s, a.value_weighted_frac * 100, color=ORANGE, linewidth=1.5,
+    ax.plot(a.delta_s, a.frac_p50 * 100, color=BLUE, linewidth=1.0, label="Archive, median slot")
+    ax.plot(a.delta_s, a.value_weighted_frac * 100, color=ORANGE, linewidth=1.0,
             linestyle=(0, (5, 1.6)), label="Archive, value-weighted")
-    ax.plot(c.delta_s, c.frac_p50 * 100, color=GREY, linewidth=1.2,
+    ax.plot(c.delta_s, c.frac_p50 * 100, color=GREY, linewidth=0.9,
             linestyle=(0, (1, 1.2)), label="Census, median slot")
 
     ax.set_xlim(0, X_MAX)
